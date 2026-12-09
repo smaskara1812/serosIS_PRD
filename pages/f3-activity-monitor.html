@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Activity Monitor – SerosIS product description</title>
+<link rel="icon" href="../assets/favicon.ico">
+<script>try{var t=localStorage.getItem("seros-doc-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body style="--accent:#c0392b">
+<div class="progress" id="progress"></div>
+<input type="checkbox" id="navtoggle" hidden>
+<aside id="side"><a class="logo" href="../index.html" aria-label="SerosIS product description home"><span class="pill"><img src="../assets/seros-logo.png" alt="Seros"></span></a>
+<button type="button" class="find" id="openfind" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" id="tree" aria-label="Sections">
+<a class="item" href="../index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Start</a>
+<details class="grp"><summary>Overview<em>28</em></summary><ul class="sub">
+<li><a href="../chapters/01-what-serosis-is.html"><code>1</code>What SerosIS is</a></li>
+<li><a href="../chapters/02-how-it-is-built.html"><code>2</code>How it is built</a></li>
+<li><a href="../chapters/03-signing-in-and-access-control.html"><code>3</code>Signing in and access control</a></li>
+<li><a href="../chapters/04-how-a-screen-behaves-conventions-you-will-see-everywhere.html"><code>4</code>How a screen behaves (conventions you will see everywhere)</a></li>
+<li><a href="../chapters/05-how-validation-works.html"><code>5</code>How validation works</a></li>
+<li><a href="../chapters/06-data-conventions.html"><code>6</code>Data conventions</a></li>
+<li><a href="../chapters/07-approvals-notifications-and-mail.html"><code>7</code>Approvals, notifications and mail</a></li>
+<li><a href="../chapters/08-reports-and-exports-in-the-product.html"><code>8</code>Reports and exports in the product</a></li>
+<li><a href="../chapters/09-legacy-parity.html"><code>9</code>Legacy parity</a></li>
+<li><a href="../chapters/10-home-screen-banners-and-hidden-touches.html"><code>10</code>Home screen, banners and hidden touches</a></li>
+<li><a href="../chapters/11-security.html"><code>11</code>Security</a></li>
+<li><a href="../chapters/12-rig-personnel-how-the-people-side-fits-together.html"><code>12</code>Rig Personnel – how the people side fits together</a></li>
+<li><a href="../chapters/13-automatic-mails-and-the-scheduler.html"><code>13</code>Automatic mails and the scheduler</a></li>
+<li><a href="../chapters/14-search-shortcuts-and-small-touches.html"><code>14</code>Search, shortcuts and small touches</a></li>
+<li><a href="../chapters/15-how-mail-works-behind-the-screens.html"><code>15</code>How mail works behind the screens</a></li>
+<li><a href="../chapters/16-signing-in-sessions-and-passwords.html"><code>16</code>Signing in, sessions and passwords</a></li>
+<li><a href="../chapters/17-who-can-see-and-do-what.html"><code>17</code>Who can see and do what</a></li>
+<li><a href="../chapters/18-history-and-revert.html"><code>18</code>History and revert</a></li>
+<li><a href="../chapters/19-the-approval-workflow.html"><code>19</code>The approval workflow</a></li>
+<li><a href="../chapters/20-drilling-reports-and-the-numbers-derived-from-them.html"><code>20</code>Drilling reports and the numbers derived from them</a></li>
+<li><a href="../chapters/21-incidents-hazard-cards-and-hse-records.html"><code>21</code>Incidents, hazard cards and HSE records</a></li>
+<li><a href="../chapters/22-dashboards-and-analytics.html"><code>22</code>Dashboards and analytics</a></li>
+<li><a href="../chapters/23-exports-pdfs-and-uploaded-files.html"><code>23</code>Exports, PDFs and uploaded files</a></li>
+<li><a href="../chapters/24-rig-personnel-how-the-people-rules-work.html"><code>24</code>Rig Personnel: how the people rules work</a></li>
+<li><a href="../chapters/25-new-joiner-documents-onboarding-invites-and-offer-letters.html"><code>25</code>New-joiner documents: onboarding invites and offer letters</a></li>
+<li><a href="../chapters/26-the-home-screen-notices-and-banners.html"><code>26</code>The home screen, notices and banners</a></li>
+<li><a href="../chapters/27-masters-validation-and-legacy-data.html"><code>27</code>Masters, validation and legacy data</a></li>
+<li><a href="../chapters/28-planned-downtime.html"><code>28</code>Planned downtime</a></li>
+</ul></details>
+<p class="label">Modules</p>
+<a class="item" href="../modules/home-and-sign-in.html" style="--c:#1a3f7a"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>Home and sign-in</span><em>2</em></a>
+<a class="item" href="../modules/dashboards.html" style="--c:#2563eb"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Dashboards</span><em>13</em></a>
+<a class="item" href="../modules/masters.html" style="--c:#0f766e"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zm8 3v6c0 1.7-3 3-8 3s-8-1.3-8-3V6m16 6v6c0 1.7-3 3-8 3s-8-1.3-8-3v-6"/></svg><span>Masters</span><em>100</em></a>
+<a class="item" href="../modules/it-asset.html" style="--c:#7c3aed"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H4zM2 19h20"/></svg><span>IT Asset</span><em>5</em></a>
+<a class="item" href="../modules/drilling-details.html" style="--c:#b45309"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v12m-4-4l4 4 4-4M5 22h14"/></svg><span>Drilling Details</span><em>6</em></a>
+<details class="grp mod" open style="--c:#c0392b"><summary class="item cur"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>QHSE</span><em>22</em></summary>
+<a class="hublink" href="../modules/qhse.html">All 22 pages as cards</a><input class="filter" id="sidefilter" type="search" placeholder="Filter pages…" aria-label="Filter pages in this module">
+<details class="sg" open><summary>Rig Certificates<em>2</em></summary>
+<ul class="sub">
+<li><a href="../pages/f1-rig-certificates.html"><code>F.1</code>Rig Certificates</a></li>
+<li><a href="../pages/f2-rig-certificate-schedule.html"><code>F.2</code>Rig Certificate Schedule</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Activities &amp; Actions<em>3</em></summary>
+<ul class="sub">
+<li><a class="cur" aria-current="page" href="../pages/f3-activity-monitor.html"><code>F.3</code>Activity Monitor</a></li>
+<li><a href="../pages/f4-activity-closure-analysis.html"><code>F.4</code>Activity Closure Analysis</a></li>
+<li><a href="../pages/f5-corrective-actions-reporting.html"><code>F.5</code>Corrective Actions Reporting</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Incidents<em>4</em></summary>
+<ul class="sub">
+<li><a href="../pages/f6-incident-details.html"><code>F.6</code>Incident Details</a></li>
+<li><a href="../pages/f7-incident-root-cause.html"><code>F.7</code>Incident Root Cause</a></li>
+<li><a href="../pages/f8-incident-actions.html"><code>F.8</code>Incident Actions</a></li>
+<li><a href="../pages/f9-incident-register.html"><code>F.9</code>Incident Register</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Hazard &amp; Monthly Reports<em>3</em></summary>
+<ul class="sub">
+<li><a href="../pages/f10-hazard-id-card.html"><code>F.10</code>Hazard ID Card</a></li>
+<li><a href="../pages/f11-mis-monthly-hse-return.html"><code>F.11</code>MIS Monthly HSE Return</a></li>
+<li><a href="../pages/f12-monthly-hse-review.html"><code>F.12</code>Monthly HSE Review</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Drills &amp; Indicators<em>5</em></summary>
+<ul class="sub">
+<li><a href="../pages/f13-hse-drills-exercises.html"><code>F.13</code>HSE Drills / Exercises</a></li>
+<li><a href="../pages/f14-hse-weekly-drill.html"><code>F.14</code>HSE Weekly Drill</a></li>
+<li><a href="../pages/f15-hse-drill-report.html"><code>F.15</code>HSE Drill Report</a></li>
+<li><a href="../pages/f16-hse-leading-indicators.html"><code>F.16</code>HSE - Leading Indicators</a></li>
+<li><a href="../pages/f17-hse-lagging-indicators.html"><code>F.17</code>HSE - Lagging Indicators</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Training<em>5</em></summary>
+<ul class="sub">
+<li><a href="../pages/f18-training-group.html"><code>F.18</code>Training Group</a></li>
+<li><a href="../pages/f19-training-org.html"><code>F.19</code>Training Org</a></li>
+<li><a href="../pages/f20-training-certificate-to-rank-mapping.html"><code>F.20</code>Training Certificate to Rank Mapping</a></li>
+<li><a href="../pages/f21-training-log.html"><code>F.21</code>Training Log</a></li>
+<li><a href="../pages/f22-training-report.html"><code>F.22</code>Training Report</a></li>
+</ul>
+</details>
+</details>
+<a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
+<a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
+<a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
+<details class="grp"><summary>Reference<em>5</em></summary><ul class="sub">
+<li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
+<li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
+<li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
+<li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
+<li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+</ul></details></nav>
+<div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
+<div class="stage">
+<header class="top"><label for="navtoggle" class="burger" aria-label="Menu">☰</label><div class="crumbs"><a href="../index.html">Start</a> › <a href="../modules/qhse.html">QHSE</a> › <span>F.3 Activity Monitor</span></div><button type="button" class="find2" id="openfind2" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header>
+<div class="grid"><main id="main"><article class="content"><p class="kicker" style="color:#c0392b">QHSE · Activities &amp; Actions · F.3</p><h1>Activity Monitor</h1><table>
+<colgroup>
+<col style="width: 18%" />
+<col style="width: 82%" />
+</colgroup>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where</td>
+<td>QHSE › Activities &amp; Actions › Activity Monitor</td>
+</tr>
+<tr>
+<td>Route</td>
+<td><code>/qhse/activity-monitor</code></td>
+</tr>
+<tr>
+<td>Menu key / right</td>
+<td><code>qhse.activity_monitor</code> – View, Add, Edit, Delete, Export are granted separately per user</td>
+</tr>
+<tr>
+<td>Legacy form</td>
+<td>Activity Monitor</td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>/api/qhse/activity-monitor/</code>, <code>/api/qhse/activity-monitor/suggest/</code>, <code>/api/qhse/activity-monitor/1/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Purpose.</strong> Schedules recurring HSE activities (inspections, certificate renewals…) against an optional rig, tracks completion, and creates the next schedule automatically.</p>
+<p><img loading="lazy" src="../img/screens/qhse__activity-monitor__page.jpg" class="shot" alt="Activity Monitor – Screen" /></p>
+<h2 id="what-the-screen-shows">What the screen shows</h2>
+<ul>
+<li><strong>Split view:</strong> left = list (search; a status drop-down Open / Completed / All; a sort drop-down, default <em>most overdue first</em>; <em>Filter by Activity</em>; <em>Filter by Rig</em>; Excel export; <strong>+ New</strong>) where overdue items carry a red dot; right = <strong>New Activity Monitor</strong> or the selected record.</li>
+<li><strong>Form:</strong> Activity, Rig, Schedule Date, Planning Remark; when editing also Original Date, a <strong>Completion</strong> block (Completion Date, Completion Gap, Completion Remark) and a <strong>Next Schedule</strong> block (<em>Next Schedule Required</em> Yes/No, Next Schedule Date, Next Planning Remark), then <strong>Update</strong>.</li>
+<li>A completed record shows “Activity already completed. Data can not be altered.”</li>
+</ul>
+<h2 id="inputs">Inputs</h2>
+<p>This page has no data-entry fields (it is a view/report).</p>
+<h2 id="backend-logic">Backend logic</h2>
+<ul>
+<li>Page backed by custom endpoints (<code>qhse/activity-monitor/</code>, <code>.../suggest/</code>, <code>.../&lt;id&gt;/</code>).</li>
+<li><strong>Completion Gap is derived, not stored:</strong> scheduled date vs completion date (positive = completed early, negative = late).</li>
+<li><strong>Next Schedule</strong> is honoured only on the save in which the Completion Date is filled in, and creates the successor row (“Completed — next schedule created”).</li>
+<li>Server-side rules (legacy had them only in client JS): an earlier record for the same Activity/Rig that is still open blocks a new one; a Planning Remark is required on reschedule; Next Schedule Date must be after the Schedule Date; dates cannot be in the future where they record the past.</li>
+<li>The <code>suggest</code> endpoint pre-fills the next date from the activity’s frequency.</li>
+</ul>
+<h2 id="api-endpoints-used">API endpoints used</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 34%" />
+<col style="width: 40%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+<th>Right needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET / POST</td>
+<td>/api/qhse/activity-monitor/</td>
+<td>List (Search) + Create (Add).</td>
+<td>Per method</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-monitor/suggest/</td>
+<td>Add-mode helper: suggested Schedule Date (last date for this</td>
+<td>Per method</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-monitor/export/</td>
+<td>ActivityMonitorExportView</td>
+<td>Per method</td>
+</tr>
+<tr>
+<td>GET / PATCH</td>
+<td>/api/qhse/activity-monitor/<int:pk>/</td>
+<td>ActivityMonitorDetailView</td>
+<td>Per method</td>
+</tr>
+</tbody>
+</table>
+<h2 id="validations">Validations</h2>
+<p><em>Messages the application can show</em> (red outline on the exact field where one applies):</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 22%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr>
+<th>Checked in</th>
+<th>Field</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Activity must be selected.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Schedule Date must be entered.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Activity not found.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Rig must be selected for this Activity.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>activity is required</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Activity already completed. Data can not be altered.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Planning Remark must be entered when Schedule Date changes.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Completion Remark must be entered.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Invalid Schedule Date.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Completion Date must be on or before today.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Select whether to create Next Schedule (Yes / No).</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Invalid Completion Date.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Next Schedule Date must be entered.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Next Schedule Date must be greater than Schedule Date.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Invalid Next Schedule Date.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Legacy rule coverage</em> – 13 rules from the legacy document for “Activity Monitor”: 11 browser + server, 1 server, 1 differs (by decision).</p>
+<table>
+<colgroup>
+<col style="width: 7%" />
+<col style="width: 30%" />
+<col style="width: 12%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Legacy rule</th>
+<th>Handled</th>
+<th>How it behaves here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V0130</td>
+<td>Activity: Select an activity.</td>
+<td>Browser + server</td>
+<td>Activity is required: The Add/Update button waits for it and the server also requires it.</td>
+</tr>
+<tr>
+<td>V0131</td>
+<td>Schedule Date: Enter a schedule date.</td>
+<td>Browser + server</td>
+<td>Schedule Date is required: The Add/Update button waits for it and the server also requires it.</td>
+</tr>
+<tr>
+<td>V0132</td>
+<td>Schedule Date: Enter a valid schedule date.</td>
+<td>Browser + server</td>
+<td>Schedule Date must be a real date: the picker and now the server (on Add too, with a plain message).</td>
+</tr>
+<tr>
+<td>V0133</td>
+<td>Rig: Select a rig.</td>
+<td>Browser + server</td>
+<td>Rig is required for Vessel and Rig activities: The Add/Update button waits for it and the server also requires it.</td>
+</tr>
+<tr>
+<td>V0134</td>
+<td>Planning Remark: Enter a planning remark.</td>
+<td>Browser + server</td>
+<td>Planning Remark is required when the Schedule Date changes: The Add/Update button waits for it and the server also requires it.</td>
+</tr>
+<tr>
+<td>V0135</td>
+<td>Completion Date: Enter a valid completion date.</td>
+<td>Browser + server</td>
+<td>Completion Date must be a real date: the picker and the server both check it.</td>
+</tr>
+<tr>
+<td>V0136</td>
+<td>Completion Date: Ensure the completion date is less than or equal to the current date.</td>
+<td>Browser + server</td>
+<td>Completion Date not in the future: the picker stops at today and the server refuses it.</td>
+</tr>
+<tr>
+<td>V0137</td>
+<td>Completion Remark: Enter a completion remark.</td>
+<td>Browser + server</td>
+<td>Completion Remark is required with a Completion Date: The Add/Update button waits for it and the server also requires it.</td>
+</tr>
+<tr>
+<td>V0138</td>
+<td>Next Monitor Date: Enter a next monitor date.</td>
+<td>Browser + server</td>
+<td>Next Schedule Date is required when a next schedule is wanted: The Add/Update button waits for it and the server also requires it.</td>
+</tr>
+<tr>
+<td>V0139</td>
+<td>Next Monitor Date: Enter a valid next monitor date.</td>
+<td>Browser + server</td>
+<td>Next Schedule Date must be a real date: the picker and the server check it.</td>
+</tr>
+<tr>
+<td>V0140</td>
+<td>Next Schedule Date: Ensure the next schedule date is later than the schedule date.</td>
+<td>Browser + server</td>
+<td>Next Schedule Date must be after the Schedule Date: the button waits for it and the server refuses it.</td>
+</tr>
+<tr>
+<td>V0141</td>
+<td>CR_DT Field: This field defaults to the current date.</td>
+<td>Server</td>
+<td>Set by the server on create.</td>
+</tr>
+<tr>
+<td>V0142</td>
+<td>ACTIVITY_COMPL_DT: This date will be later than the previous month’s date and earlier than the current date.</td>
+<td>Differs (by decision)</td>
+<td>Decision: only the “not in the future” half is kept (picker and server). The “later than the previous month’s date” half is not enforced: a one-month window would block normal use, and you chose not to use the previous-completion reading.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="output-and-reports">Output and reports</h2>
+<ul>
+<li>Excel export of the current filter.</li>
+</ul>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li>Activity master, Rig; feeds Activity Closure Analysis.</li>
+</ul>
+<div class="pn"><a class="prev" href="../pages/f2-rig-certificate-schedule.html"><small>Previous</small>F.2 Rig Certificate Schedule</a><a class="next" href="../pages/f4-activity-closure-analysis.html"><small>Next</small>F.4 Activity Closure Analysis</a></div></article>
+<footer>SerosIS · Product description · built from the application, its code and the legacy validation tracker · December 2026</footer></main>
+<aside id="rail" aria-label="On this page"></aside></div>
+</div>
+<div id="finder" hidden><div class="fbox"><input id="q" type="search" placeholder="Search every page, chapter and reference…" autocomplete="off" aria-label="Search"><div id="results"></div><div class="fhint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script>window.SITE_BASE="../";</script>
+<script src="../assets/site.js"></script>
+</body></html>

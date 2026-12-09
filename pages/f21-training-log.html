@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Training Log – SerosIS product description</title>
+<link rel="icon" href="../assets/favicon.ico">
+<script>try{var t=localStorage.getItem("seros-doc-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body style="--accent:#c0392b">
+<div class="progress" id="progress"></div>
+<input type="checkbox" id="navtoggle" hidden>
+<aside id="side"><a class="logo" href="../index.html" aria-label="SerosIS product description home"><span class="pill"><img src="../assets/seros-logo.png" alt="Seros"></span></a>
+<button type="button" class="find" id="openfind" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" id="tree" aria-label="Sections">
+<a class="item" href="../index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Start</a>
+<details class="grp"><summary>Overview<em>28</em></summary><ul class="sub">
+<li><a href="../chapters/01-what-serosis-is.html"><code>1</code>What SerosIS is</a></li>
+<li><a href="../chapters/02-how-it-is-built.html"><code>2</code>How it is built</a></li>
+<li><a href="../chapters/03-signing-in-and-access-control.html"><code>3</code>Signing in and access control</a></li>
+<li><a href="../chapters/04-how-a-screen-behaves-conventions-you-will-see-everywhere.html"><code>4</code>How a screen behaves (conventions you will see everywhere)</a></li>
+<li><a href="../chapters/05-how-validation-works.html"><code>5</code>How validation works</a></li>
+<li><a href="../chapters/06-data-conventions.html"><code>6</code>Data conventions</a></li>
+<li><a href="../chapters/07-approvals-notifications-and-mail.html"><code>7</code>Approvals, notifications and mail</a></li>
+<li><a href="../chapters/08-reports-and-exports-in-the-product.html"><code>8</code>Reports and exports in the product</a></li>
+<li><a href="../chapters/09-legacy-parity.html"><code>9</code>Legacy parity</a></li>
+<li><a href="../chapters/10-home-screen-banners-and-hidden-touches.html"><code>10</code>Home screen, banners and hidden touches</a></li>
+<li><a href="../chapters/11-security.html"><code>11</code>Security</a></li>
+<li><a href="../chapters/12-rig-personnel-how-the-people-side-fits-together.html"><code>12</code>Rig Personnel – how the people side fits together</a></li>
+<li><a href="../chapters/13-automatic-mails-and-the-scheduler.html"><code>13</code>Automatic mails and the scheduler</a></li>
+<li><a href="../chapters/14-search-shortcuts-and-small-touches.html"><code>14</code>Search, shortcuts and small touches</a></li>
+<li><a href="../chapters/15-how-mail-works-behind-the-screens.html"><code>15</code>How mail works behind the screens</a></li>
+<li><a href="../chapters/16-signing-in-sessions-and-passwords.html"><code>16</code>Signing in, sessions and passwords</a></li>
+<li><a href="../chapters/17-who-can-see-and-do-what.html"><code>17</code>Who can see and do what</a></li>
+<li><a href="../chapters/18-history-and-revert.html"><code>18</code>History and revert</a></li>
+<li><a href="../chapters/19-the-approval-workflow.html"><code>19</code>The approval workflow</a></li>
+<li><a href="../chapters/20-drilling-reports-and-the-numbers-derived-from-them.html"><code>20</code>Drilling reports and the numbers derived from them</a></li>
+<li><a href="../chapters/21-incidents-hazard-cards-and-hse-records.html"><code>21</code>Incidents, hazard cards and HSE records</a></li>
+<li><a href="../chapters/22-dashboards-and-analytics.html"><code>22</code>Dashboards and analytics</a></li>
+<li><a href="../chapters/23-exports-pdfs-and-uploaded-files.html"><code>23</code>Exports, PDFs and uploaded files</a></li>
+<li><a href="../chapters/24-rig-personnel-how-the-people-rules-work.html"><code>24</code>Rig Personnel: how the people rules work</a></li>
+<li><a href="../chapters/25-new-joiner-documents-onboarding-invites-and-offer-letters.html"><code>25</code>New-joiner documents: onboarding invites and offer letters</a></li>
+<li><a href="../chapters/26-the-home-screen-notices-and-banners.html"><code>26</code>The home screen, notices and banners</a></li>
+<li><a href="../chapters/27-masters-validation-and-legacy-data.html"><code>27</code>Masters, validation and legacy data</a></li>
+<li><a href="../chapters/28-planned-downtime.html"><code>28</code>Planned downtime</a></li>
+</ul></details>
+<p class="label">Modules</p>
+<a class="item" href="../modules/home-and-sign-in.html" style="--c:#1a3f7a"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>Home and sign-in</span><em>2</em></a>
+<a class="item" href="../modules/dashboards.html" style="--c:#2563eb"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Dashboards</span><em>13</em></a>
+<a class="item" href="../modules/masters.html" style="--c:#0f766e"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zm8 3v6c0 1.7-3 3-8 3s-8-1.3-8-3V6m16 6v6c0 1.7-3 3-8 3s-8-1.3-8-3v-6"/></svg><span>Masters</span><em>100</em></a>
+<a class="item" href="../modules/it-asset.html" style="--c:#7c3aed"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H4zM2 19h20"/></svg><span>IT Asset</span><em>5</em></a>
+<a class="item" href="../modules/drilling-details.html" style="--c:#b45309"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v12m-4-4l4 4 4-4M5 22h14"/></svg><span>Drilling Details</span><em>6</em></a>
+<details class="grp mod" open style="--c:#c0392b"><summary class="item cur"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>QHSE</span><em>22</em></summary>
+<a class="hublink" href="../modules/qhse.html">All 22 pages as cards</a><input class="filter" id="sidefilter" type="search" placeholder="Filter pages…" aria-label="Filter pages in this module">
+<details class="sg" open><summary>Rig Certificates<em>2</em></summary>
+<ul class="sub">
+<li><a href="../pages/f1-rig-certificates.html"><code>F.1</code>Rig Certificates</a></li>
+<li><a href="../pages/f2-rig-certificate-schedule.html"><code>F.2</code>Rig Certificate Schedule</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Activities &amp; Actions<em>3</em></summary>
+<ul class="sub">
+<li><a href="../pages/f3-activity-monitor.html"><code>F.3</code>Activity Monitor</a></li>
+<li><a href="../pages/f4-activity-closure-analysis.html"><code>F.4</code>Activity Closure Analysis</a></li>
+<li><a href="../pages/f5-corrective-actions-reporting.html"><code>F.5</code>Corrective Actions Reporting</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Incidents<em>4</em></summary>
+<ul class="sub">
+<li><a href="../pages/f6-incident-details.html"><code>F.6</code>Incident Details</a></li>
+<li><a href="../pages/f7-incident-root-cause.html"><code>F.7</code>Incident Root Cause</a></li>
+<li><a href="../pages/f8-incident-actions.html"><code>F.8</code>Incident Actions</a></li>
+<li><a href="../pages/f9-incident-register.html"><code>F.9</code>Incident Register</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Hazard &amp; Monthly Reports<em>3</em></summary>
+<ul class="sub">
+<li><a href="../pages/f10-hazard-id-card.html"><code>F.10</code>Hazard ID Card</a></li>
+<li><a href="../pages/f11-mis-monthly-hse-return.html"><code>F.11</code>MIS Monthly HSE Return</a></li>
+<li><a href="../pages/f12-monthly-hse-review.html"><code>F.12</code>Monthly HSE Review</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Drills &amp; Indicators<em>5</em></summary>
+<ul class="sub">
+<li><a href="../pages/f13-hse-drills-exercises.html"><code>F.13</code>HSE Drills / Exercises</a></li>
+<li><a href="../pages/f14-hse-weekly-drill.html"><code>F.14</code>HSE Weekly Drill</a></li>
+<li><a href="../pages/f15-hse-drill-report.html"><code>F.15</code>HSE Drill Report</a></li>
+<li><a href="../pages/f16-hse-leading-indicators.html"><code>F.16</code>HSE - Leading Indicators</a></li>
+<li><a href="../pages/f17-hse-lagging-indicators.html"><code>F.17</code>HSE - Lagging Indicators</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Training<em>5</em></summary>
+<ul class="sub">
+<li><a href="../pages/f18-training-group.html"><code>F.18</code>Training Group</a></li>
+<li><a href="../pages/f19-training-org.html"><code>F.19</code>Training Org</a></li>
+<li><a href="../pages/f20-training-certificate-to-rank-mapping.html"><code>F.20</code>Training Certificate to Rank Mapping</a></li>
+<li><a class="cur" aria-current="page" href="../pages/f21-training-log.html"><code>F.21</code>Training Log</a></li>
+<li><a href="../pages/f22-training-report.html"><code>F.22</code>Training Report</a></li>
+</ul>
+</details>
+</details>
+<a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
+<a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
+<a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
+<details class="grp"><summary>Reference<em>5</em></summary><ul class="sub">
+<li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
+<li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
+<li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
+<li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
+<li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+</ul></details></nav>
+<div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
+<div class="stage">
+<header class="top"><label for="navtoggle" class="burger" aria-label="Menu">☰</label><div class="crumbs"><a href="../index.html">Start</a> › <a href="../modules/qhse.html">QHSE</a> › <span>F.21 Training Log</span></div><button type="button" class="find2" id="openfind2" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header>
+<div class="grid"><main id="main"><article class="content"><p class="kicker" style="color:#c0392b">QHSE · Training · F.21</p><h1>Training Log</h1><table>
+<colgroup>
+<col style="width: 18%" />
+<col style="width: 82%" />
+</colgroup>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where</td>
+<td>QHSE › Training › Training Log</td>
+</tr>
+<tr>
+<td>Route</td>
+<td><code>/qhse/training-log</code></td>
+</tr>
+<tr>
+<td>Menu key / right</td>
+<td><code>qhse.training_log</code> – View, Add, Edit, Delete, Export are granted separately per user</td>
+</tr>
+<tr>
+<td>Legacy form</td>
+<td>Training log</td>
+</tr>
+<tr>
+<td>Database tables</td>
+<td><code>hse_training_log_hdr</code>, <code>hse_training_log_dtl</code></td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>/api/qhse/training-log/</code>, <code>/api/qhse/training-log-trainees/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Purpose.</strong> Records a training session held at a rig and the people who attended, including certificate details and an uploaded certificate file.</p>
+<p><img loading="lazy" src="../img/screens/qhse__training-log__page.jpg" class="shot" alt="Training Log – Screen" /></p>
+<p><img loading="lazy" src="../img/screens/qhse__training-log__new.jpg" class="shot" alt="Training Log – New record" /></p>
+<p><img loading="lazy" src="../img/screens/qhse__training-log__edit.jpg" class="shot" alt="Training Log – Editing an existing record" /></p>
+<h2 id="what-the-screen-shows">What the screen shows</h2>
+<ul>
+<li><strong>List page:</strong> search (rig, course, location, training org); columns Rig, Course, Type, date; open, delete (lists trainees that go with it); Excel export.</li>
+<li><strong>Header:</strong> Rig, Course Name, Training Date, Training Location, Training Type (Internal/External), Duration (days), Training Org, Trainer Name, Assessment Conducted (Yes/No). The rig is locked after save.</li>
+<li><strong>Trainee grid:</strong> Training Party, Employee (active staff on the rig), Category, First/Middle/Last Name, Designation (Rank), Department, Company, Certificate Issued, Certificate No., Certificate Date, Valid Upto, Certificate File (image, PDF or Word, ≤ 5 MB), View/Remove.</li>
+</ul>
+<h2 id="inputs">Inputs</h2>
+<p><em>Data fields saved through <code>/api/qhse/training-log/</code> (TrainingLogHdrSerializer):</em></p>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 22%" />
+<col style="width: 14%" />
+<col style="width: 8%" />
+<col style="width: 32%" />
+</colgroup>
+<thead>
+<tr>
+<th>Field</th>
+<th>API name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Training location</td>
+<td>training_location</td>
+<td>Text</td>
+<td>Yes</td>
+<td>max 50 characters</td>
+</tr>
+<tr>
+<td>Course duration</td>
+<td>course_duration</td>
+<td>Whole number</td>
+<td>Yes</td>
+<td>min 1; max 255</td>
+</tr>
+<tr>
+<td>Assessment conducted</td>
+<td>assessment_conducted</td>
+<td>Choice</td>
+<td>Yes</td>
+<td>one of: Y, N</td>
+</tr>
+<tr>
+<td>Training dt</td>
+<td>training_dt</td>
+<td>Date</td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>Training type</td>
+<td>training_type</td>
+<td>Choice</td>
+<td>Yes</td>
+<td>one of: Internal, External</td>
+</tr>
+<tr>
+<td>Rig</td>
+<td>rig</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Cert</td>
+<td>cert</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_cert</code></td>
+</tr>
+<tr>
+<td>Training org</td>
+<td>training_org</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>hse_training_org_hdr</code></td>
+</tr>
+<tr>
+<td>Training org dtl</td>
+<td>training_org_dtl</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>hse_training_org_dtl</code></td>
+</tr>
+</tbody>
+</table>
+<p><em>Data fields saved through <code>/api/qhse/training-log-trainees/</code> (TrainingLogDtlSerializer):</em></p>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 22%" />
+<col style="width: 14%" />
+<col style="width: 8%" />
+<col style="width: 32%" />
+</colgroup>
+<thead>
+<tr>
+<th>Field</th>
+<th>API name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Certificate issued</td>
+<td>certificate_issued</td>
+<td>Choice</td>
+<td>Yes</td>
+<td>one of: Y, N</td>
+</tr>
+<tr>
+<td>Training party</td>
+<td>training_party</td>
+<td>Text</td>
+<td>Yes</td>
+<td>max 15 characters</td>
+</tr>
+<tr>
+<td>Trainee fname</td>
+<td>trainee_fname</td>
+<td>Text</td>
+<td>No</td>
+<td>max 20 characters</td>
+</tr>
+<tr>
+<td>Trainee mname</td>
+<td>trainee_mname</td>
+<td>Text</td>
+<td>No</td>
+<td>max 20 characters</td>
+</tr>
+<tr>
+<td>Trainee lname</td>
+<td>trainee_lname</td>
+<td>Text</td>
+<td>No</td>
+<td>max 25 characters</td>
+</tr>
+<tr>
+<td>Trainee designation</td>
+<td>trainee_designation</td>
+<td>Text</td>
+<td>No</td>
+<td>max 35 characters</td>
+</tr>
+<tr>
+<td>Trainee department</td>
+<td>trainee_department</td>
+<td>Text</td>
+<td>No</td>
+<td>max 50 characters</td>
+</tr>
+<tr>
+<td>Company name</td>
+<td>company_name</td>
+<td>Text</td>
+<td>No</td>
+<td>max 75 characters</td>
+</tr>
+<tr>
+<td>Certificate no</td>
+<td>certificate_no</td>
+<td>Text</td>
+<td>No</td>
+<td>max 25 characters</td>
+</tr>
+<tr>
+<td>Certificate dt</td>
+<td>certificate_dt</td>
+<td>Date</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Cert valid upto</td>
+<td>cert_valid_upto</td>
+<td>Date</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Hdr</td>
+<td>hdr</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>hse_training_log_hdr</code></td>
+</tr>
+<tr>
+<td>Fs emp</td>
+<td>fs_emp</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_fs_employee</code></td>
+</tr>
+<tr>
+<td>Fs category</td>
+<td>fs_category</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_fs_category</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="backend-logic">Backend logic</h2>
+<ul>
+<li>Tables <code>hse_training_log_hdr</code> / <code>hse_training_log_dtl</code>.</li>
+<li>Course must be a certificate that has active rank mappings; Training Date cannot be in the future; the trainer must belong to the chosen Training Org.</li>
+<li><strong>Training Party</strong>: <em>Seros</em> (staff picked from the roster of active staff on that rig; category, name, designation, department and company are copied in – company is the rig’s company on the training date) or Operator / Visitor / Subcontractor / Other (typed).</li>
+<li><strong>Certificate Issued = Yes</strong> requires certificate number (≤ 25), date (not in the future) and valid-upto (not before the issue date and after today); <strong>No</strong> clears them and any file.</li>
+<li>Once saved, only a trainee’s certificate details can change. Deleting a log deletes its trainees and certificate files.</li>
+<li>These rules apply when a row is created or the field changes; old records are never re-judged.</li>
+</ul>
+<h2 id="api-endpoints-used">API endpoints used</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 34%" />
+<col style="width: 40%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+<th>Right needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/</td>
+<td>List (search, filters, paging)</td>
+<td>View</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/qhse/training-log/</td>
+<td>Create</td>
+<td>Add</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/{id}/</td>
+<td>Open one record</td>
+<td>View</td>
+</tr>
+<tr>
+<td>PUT/PATCH</td>
+<td>/api/qhse/training-log/{id}/</td>
+<td>Update</td>
+<td>Edit</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>/api/qhse/training-log/{id}/</td>
+<td>Delete</td>
+<td>Delete</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/categories/</td>
+<td>categories</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/certificates/</td>
+<td>certificates</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/{id}/check-delete/</td>
+<td>Pre-check: what depends on this record</td>
+<td>View</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/employees/</td>
+<td>Active staff currently on ?rig=, with the fields a trainee row copies.</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/export/</td>
+<td>Export the current list (CSV/Excel)</td>
+<td>Export</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/orgs/</td>
+<td>orgs</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/party-options/</td>
+<td>party options</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/ranks/</td>
+<td>ranks</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log/trainers/</td>
+<td>trainers</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log-trainees/</td>
+<td>List (search, filters, paging)</td>
+<td>View</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/qhse/training-log-trainees/</td>
+<td>Create</td>
+<td>Add</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log-trainees/{id}/</td>
+<td>Open one record</td>
+<td>View</td>
+</tr>
+<tr>
+<td>PUT/PATCH</td>
+<td>/api/qhse/training-log-trainees/{id}/</td>
+<td>Update</td>
+<td>Edit</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>/api/qhse/training-log-trainees/{id}/</td>
+<td>Delete</td>
+<td>Delete</td>
+</tr>
+<tr>
+<td>DELETE / POST</td>
+<td>/api/qhse/training-log-trainees/{id}/certificate/</td>
+<td>certificate</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log-trainees/{id}/check-delete/</td>
+<td>Pre-check: what depends on this record</td>
+<td>View</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-log-trainees/export/</td>
+<td>Export the current list (CSV/Excel)</td>
+<td>Export</td>
+</tr>
+</tbody>
+</table>
+<h2 id="validations">Validations</h2>
+<p><em>Messages the application can show</em> (red outline on the exact field where one applies):</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 22%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr>
+<th>Checked in</th>
+<th>Field</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Server</td>
+<td>rig</td>
+<td>The rig can’t be changed once the log is saved.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>training_dt</td>
+<td>Training Date can’t be in the future.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>training_org_dtl</td>
+<td>Choose a trainer from the selected Training Org.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>training_location</td>
+<td>This field is required.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>cert</td>
+<td>Choose a course that has ranks mapped to it.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>certificate_no</td>
+<td>Certificate No. can be at most 25 characters.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>certificate_no</td>
+<td>Enter the Certificate No.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>certificate_dt</td>
+<td>Enter the Certificate Date.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>cert_valid_upto</td>
+<td>Enter the date the certificate is valid up to.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>certificate_dt</td>
+<td>Certificate Date can’t be in the future.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>cert_valid_upto</td>
+<td>Valid Upto can’t be before the Certificate Date.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>cert_valid_upto</td>
+<td>Valid Upto must be after today.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>training_party</td>
+<td>Choose a Training Party from the list.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>fs_emp</td>
+<td>Select the employee.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>fs_emp</td>
+<td>This employee isn’t active on this rig.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>fs_category</td>
+<td>You don’t have access to this category.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Can’t be changed — remove the trainee and add them again.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>Set Certificate Issued to Yes before attaching a file.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>file is required</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td></td>
+<td>Choose a Category first.</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td></td>
+<td>Select a Category first</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td></td>
+<td>Select a Training Org first</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td></td>
+<td>Valid Upto</td>
+</tr>
+</tbody>
+</table>
+<p><em>Legacy rule coverage</em> – 25 rules from the legacy document for “Training log”: 22 browser + server, 1 server, 1 not applicable, 1 differs (by decision).</p>
+<table>
+<colgroup>
+<col style="width: 7%" />
+<col style="width: 30%" />
+<col style="width: 12%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Legacy rule</th>
+<th>Handled</th>
+<th>How it behaves here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V0400</td>
+<td>Rig: Select a rig.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0401</td>
+<td>Course Name: Select a course name.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0402</td>
+<td>Training Date: Enter the training date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0403</td>
+<td>Training Date: Ensure the training date is less than or equal to the current date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser (and the date picker stops at today) and by the server. Only when the date is new or changed.</td>
+</tr>
+<tr>
+<td>V0404</td>
+<td>Training Date: Enter a valid training date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0405</td>
+<td>Location: Enter the location.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0406</td>
+<td>Training Type: Enter the training type.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0407</td>
+<td>Course Duration: Enter the course duration.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0408</td>
+<td>Training Org: Select a training organization.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0409</td>
+<td>Trainer Name: Enter the trainer’s name.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0410</td>
+<td>Assessment Conducted: Enter whether the assessment was conducted.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0411</td>
+<td>Certificate Date: Enter the certificate date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0412</td>
+<td>Certificate Date: Ensure the certificate date is less than or equal to the current date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser (and the picker stops at today) and by the server; only when new or changed.</td>
+</tr>
+<tr>
+<td>V0413</td>
+<td>Certificate Date: Enter a valid certificate date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0414</td>
+<td>Certificate Valid Upto: Enter the certificate valid upto date.</td>
+<td>Browser + server</td>
+<td>Checked in the browser before saving (red outline) and by the server.</td>
+</tr>
+<tr>
+<td>V0415</td>
+<td>Cert Valid Upto Date: Ensure the cert valid upto date is greater than or equal to the certificate date.</td>
+<td>Browser + server</td>
+<td>Valid Upto can’t be before the Certificate Date: browser and server.</td>
+</tr>
+<tr>
+<td>V0416</td>
+<td>Cert Valid Upto Date: Ensure the cert valid upto date is greater than the current date.</td>
+<td>Browser + server</td>
+<td>Decision: “after today” (the front-end rule); today itself is refused. Browser and server; only when new or changed. The database rule (today or later) differs by one day.</td>
+</tr>
+<tr>
+<td>V0417</td>
+<td>CR_DT Field: This field defaults to the current date.</td>
+<td>Server</td>
+<td></td>
+</tr>
+<tr>
+<td>V0418</td>
+<td>ASSESSMENT_CONDUCTED: Can be ‘N’ or ‘Y’.</td>
+<td>Browser + server</td>
+<td>Only Yes/No is offered; the server rejects anything else.</td>
+</tr>
+<tr>
+<td>V0419</td>
+<td>COURSE_DURATION: Less than or equal to 255.</td>
+<td>Browser + server</td>
+<td>Duration 1 to 255: browser and server.</td>
+</tr>
+<tr>
+<td>V0420</td>
+<td>TRAINING_DT: Less than or equal to the current date.</td>
+<td>Browser + server</td>
+<td>Same as the front-end Training Date rule.</td>
+</tr>
+<tr>
+<td>V0421</td>
+<td>TRAINING_TYPE: Can be ‘INTERNAL’ or ‘EXTERNAL’.</td>
+<td>Browser + server</td>
+<td>Only Internal/External is offered; the server rejects anything else. (The document writes them in capitals; we keep Internal/External.)</td>
+</tr>
+<tr>
+<td>V0422</td>
+<td>Certificate_Dt: Less than or equal to 255.</td>
+<td>Not applicable</td>
+<td>Typo in the document (“less than or equal to 255” on a date). The real rule (not in the future) is enforced.</td>
+</tr>
+<tr>
+<td>V0423</td>
+<td>Certificate_Issued: Can be ‘N’ or ‘Y’.</td>
+<td>Browser + server</td>
+<td>Only Yes/No is offered; the server rejects anything else.</td>
+</tr>
+<tr>
+<td>V0424</td>
+<td>Cert_Valid_Upto: Greater than or equal to the current date.</td>
+<td>Differs (by decision)</td>
+<td>Database rule says today or later; we use the front-end rule “after today” by decision.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="output-and-reports">Output and reports</h2>
+<ul>
+<li>Excel export; certificate files; data feeds the Training Matrix.</li>
+</ul>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li>Rig, Certificate (via Cert → Rank mapping), Training Org / Trainer, Employee, Rank, FS Category.</li>
+</ul>
+<p><img loading="lazy" src="../img/diagrams/qhse__training-log.png" class="diagram" alt="Related tables – Training Log" /></p>
+<p><em>Dark box = this page’s table, grey = tables it looks up, green = tables that hang off it.</em></p>
+<div class="pn"><a class="prev" href="../pages/f20-training-certificate-to-rank-mapping.html"><small>Previous</small>F.20 Training Certificate to Rank Mapping</a><a class="next" href="../pages/f22-training-report.html"><small>Next</small>F.22 Training Report</a></div></article>
+<footer>SerosIS · Product description · built from the application, its code and the legacy validation tracker · December 2026</footer></main>
+<aside id="rail" aria-label="On this page"></aside></div>
+</div>
+<div id="finder" hidden><div class="fbox"><input id="q" type="search" placeholder="Search every page, chapter and reference…" autocomplete="off" aria-label="Search"><div id="results"></div><div class="fhint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script>window.SITE_BASE="../";</script>
+<script src="../assets/site.js"></script>
+</body></html>

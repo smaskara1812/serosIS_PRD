@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>API surface – SerosIS product description</title>
+<link rel="icon" href="../assets/favicon.ico">
+<script>try{var t=localStorage.getItem("seros-doc-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body style="--accent:#1a3f7a">
+<div class="progress" id="progress"></div>
+<input type="checkbox" id="navtoggle" hidden>
+<aside id="side"><a class="logo" href="../index.html" aria-label="SerosIS product description home"><span class="pill"><img src="../assets/seros-logo.png" alt="Seros"></span></a>
+<button type="button" class="find" id="openfind" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" id="tree" aria-label="Sections">
+<a class="item" href="../index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Start</a>
+<details class="grp"><summary>Overview<em>28</em></summary><ul class="sub">
+<li><a href="../chapters/01-what-serosis-is.html"><code>1</code>What SerosIS is</a></li>
+<li><a href="../chapters/02-how-it-is-built.html"><code>2</code>How it is built</a></li>
+<li><a href="../chapters/03-signing-in-and-access-control.html"><code>3</code>Signing in and access control</a></li>
+<li><a href="../chapters/04-how-a-screen-behaves-conventions-you-will-see-everywhere.html"><code>4</code>How a screen behaves (conventions you will see everywhere)</a></li>
+<li><a href="../chapters/05-how-validation-works.html"><code>5</code>How validation works</a></li>
+<li><a href="../chapters/06-data-conventions.html"><code>6</code>Data conventions</a></li>
+<li><a href="../chapters/07-approvals-notifications-and-mail.html"><code>7</code>Approvals, notifications and mail</a></li>
+<li><a href="../chapters/08-reports-and-exports-in-the-product.html"><code>8</code>Reports and exports in the product</a></li>
+<li><a href="../chapters/09-legacy-parity.html"><code>9</code>Legacy parity</a></li>
+<li><a href="../chapters/10-home-screen-banners-and-hidden-touches.html"><code>10</code>Home screen, banners and hidden touches</a></li>
+<li><a href="../chapters/11-security.html"><code>11</code>Security</a></li>
+<li><a href="../chapters/12-rig-personnel-how-the-people-side-fits-together.html"><code>12</code>Rig Personnel – how the people side fits together</a></li>
+<li><a href="../chapters/13-automatic-mails-and-the-scheduler.html"><code>13</code>Automatic mails and the scheduler</a></li>
+<li><a href="../chapters/14-search-shortcuts-and-small-touches.html"><code>14</code>Search, shortcuts and small touches</a></li>
+<li><a href="../chapters/15-how-mail-works-behind-the-screens.html"><code>15</code>How mail works behind the screens</a></li>
+<li><a href="../chapters/16-signing-in-sessions-and-passwords.html"><code>16</code>Signing in, sessions and passwords</a></li>
+<li><a href="../chapters/17-who-can-see-and-do-what.html"><code>17</code>Who can see and do what</a></li>
+<li><a href="../chapters/18-history-and-revert.html"><code>18</code>History and revert</a></li>
+<li><a href="../chapters/19-the-approval-workflow.html"><code>19</code>The approval workflow</a></li>
+<li><a href="../chapters/20-drilling-reports-and-the-numbers-derived-from-them.html"><code>20</code>Drilling reports and the numbers derived from them</a></li>
+<li><a href="../chapters/21-incidents-hazard-cards-and-hse-records.html"><code>21</code>Incidents, hazard cards and HSE records</a></li>
+<li><a href="../chapters/22-dashboards-and-analytics.html"><code>22</code>Dashboards and analytics</a></li>
+<li><a href="../chapters/23-exports-pdfs-and-uploaded-files.html"><code>23</code>Exports, PDFs and uploaded files</a></li>
+<li><a href="../chapters/24-rig-personnel-how-the-people-rules-work.html"><code>24</code>Rig Personnel: how the people rules work</a></li>
+<li><a href="../chapters/25-new-joiner-documents-onboarding-invites-and-offer-letters.html"><code>25</code>New-joiner documents: onboarding invites and offer letters</a></li>
+<li><a href="../chapters/26-the-home-screen-notices-and-banners.html"><code>26</code>The home screen, notices and banners</a></li>
+<li><a href="../chapters/27-masters-validation-and-legacy-data.html"><code>27</code>Masters, validation and legacy data</a></li>
+<li><a href="../chapters/28-planned-downtime.html"><code>28</code>Planned downtime</a></li>
+</ul></details>
+<p class="label">Modules</p>
+<a class="item" href="../modules/home-and-sign-in.html" style="--c:#1a3f7a"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>Home and sign-in</span><em>2</em></a>
+<a class="item" href="../modules/dashboards.html" style="--c:#2563eb"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Dashboards</span><em>13</em></a>
+<a class="item" href="../modules/masters.html" style="--c:#0f766e"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zm8 3v6c0 1.7-3 3-8 3s-8-1.3-8-3V6m16 6v6c0 1.7-3 3-8 3s-8-1.3-8-3v-6"/></svg><span>Masters</span><em>100</em></a>
+<a class="item" href="../modules/it-asset.html" style="--c:#7c3aed"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H4zM2 19h20"/></svg><span>IT Asset</span><em>5</em></a>
+<a class="item" href="../modules/drilling-details.html" style="--c:#b45309"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v12m-4-4l4 4 4-4M5 22h14"/></svg><span>Drilling Details</span><em>6</em></a>
+<a class="item" href="../modules/qhse.html" style="--c:#c0392b"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>QHSE</span><em>22</em></a>
+<a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
+<a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
+<a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
+<details class="grp" open><summary>Reference<em>5</em></summary><ul class="sub">
+<li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
+<li><a class="cur" aria-current="page" href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
+<li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
+<li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
+<li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+</ul></details></nav>
+<div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
+<div class="stage">
+<header class="top"><label for="navtoggle" class="burger" aria-label="Menu">☰</label><div class="crumbs"><a href="../index.html">Start</a> › <a href="../index.html#reference">Reference</a> › <span>API surface</span></div><button type="button" class="find2" id="openfind2" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header>
+<div class="grid"><main id="main"><article class="content"><p class="kicker">Reference · R2</p><h1>API surface</h1><p>The API is JSON over HTTPS under <code>/api/</code>. <strong>166 resources</strong> are standard create/read/update/delete viewsets (one per table or business record, each with <code>check-delete</code> and <code>export</code>), and the endpoints below are hand-written. Every one is gated by <code>HasMenuPermission</code> on its menu key (or <code>IsAppAdmin</code> / <code>IsAuthenticated</code> where stated).</p>
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 36%" />
+<col style="width: 36%" />
+<col style="width: 18%" />
+</colgroup>
+<thead>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+<th>Menu key / gate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-report/categories/</td>
+<td>Categories this user may report on.</td>
+<td>qhse.training_report</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-report/preview/</td>
+<td>The report as data, to show on the page. Needs View only — it is not a download.</td>
+<td>qhse.training_report</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/training-report/export/</td>
+<td>TrainingReportExportView</td>
+<td>qhse.training_report</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/hse-drill-report/export/</td>
+<td>HseDrillReportExportView</td>
+<td>qhse.hse_drill_report</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/health/</td>
+<td>health</td>
+<td>Public</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/rig-options/</td>
+<td>Rigs available to pick for the Drilling Information form’s Rig field</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/resolve-well/</td>
+<td>?rig=<id>&amp;date=<yyyy-mm-dd optional> — what Rig(+Date) on the</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/my-rigs/</td>
+<td>Rigs the current user can pick on the Drilling Report form’s Rig</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/performance-dashboard/</td>
+<td>Drilling Details → Performance Dashboard. Aggregates DrillingDtl rows</td>
+<td>drilling.performance_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/performance-dashboard/export/</td>
+<td>Full (unpaginated) export of the same filtered result — this is a</td>
+<td>drilling.performance_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/rig-utilisation/</td>
+<td>RigUtilisationDashboardView</td>
+<td>dashboards.rig_utilisation</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/drilling-performance/</td>
+<td>DrillingPerformanceDashboardView</td>
+<td>dashboards.drilling_performance</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/compliance-radar/</td>
+<td>ComplianceRadarView</td>
+<td>dashboards.compliance_radar</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/compliance-radar/export/</td>
+<td>The same items as the page (with the list’s own filters applied), as an Excel file.</td>
+<td>dashboards.compliance_radar</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboard/digest/</td>
+<td>A few live exceptions for the Home screen. Open to any signed-in user;</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/safety-performance/</td>
+<td>SafetyPerformanceDashboardView</td>
+<td>dashboards.safety_performance</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/fuel-water/</td>
+<td>FuelWaterDashboardView</td>
+<td>dashboards.fuel_water</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/rig-operations/</td>
+<td>RigOperationsDashboardView</td>
+<td>dashboards.rig_operations</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/rig-operations/things-to-check/</td>
+<td>The Things to check list on its own page: GET ?rigs=1,2&amp;kind=depth&amp;page=1&amp;page_size=25. Same right a</td>
+<td>dashboards.rig_operations</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/rig-moves/</td>
+<td>RigMovesDashboardView</td>
+<td>dashboards.rig_moves</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/fleet-operating-picture/</td>
+<td>FleetOperatingDashboardView</td>
+<td>dashboards.fleet_operating_picture</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/contract-exposure/</td>
+<td>ContractExposureDashboardView</td>
+<td>dashboards.contract_exposure</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/rig-health/</td>
+<td>RigHealthDashboardView</td>
+<td>dashboards.rig_health</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/it-asset-overview/</td>
+<td>ItAssetDashboardView</td>
+<td>dashboards.it_asset_overview</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/npt-analysis/</td>
+<td>NptDashboardView</td>
+<td>dashboards.npt_analysis</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/incident-dashboard/</td>
+<td>IncidentDashboardView</td>
+<td>dashboards.incident_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/incident-dashboard/meta/</td>
+<td>IncidentDashboardMetaView</td>
+<td>dashboards.incident_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/incident-dashboard/export/</td>
+<td>Export Excel for the pivot table exactly as shown on screen — same</td>
+<td>dashboards.incident_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/incident-dashboard/drilldown/</td>
+<td>The underlying records behind one clicked pivot cell (one dimension</td>
+<td>dashboards.incident_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboards/incident-dashboard/drilldown/print/</td>
+<td>PDF version of one drill-down’s record list — drawn with ReportLab, like</td>
+<td>dashboards.incident_dashboard</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/operations-analytics/</td>
+<td>Drilling Details → Operations Analytics. A single rig’s operation</td>
+<td>drilling.operations_analytics</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/operations-analytics/export/</td>
+<td>OperationsAnalyticsExportView</td>
+<td>drilling.operations_analytics</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/drilling-tripping-analysis/</td>
+<td>Drilling Details → Drilling &amp; Tripping Analysis. For one rig, the</td>
+<td>drilling.drilling_tripping_analysis</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/drilling-tripping-analysis/export/</td>
+<td>DrillingTrippingAnalysisExportView</td>
+<td>drilling.drilling_tripping_analysis</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/drilling-daily-data/</td>
+<td>Drilling Details → Drilling Daily Data. One row per logged</td>
+<td>drilling.drilling_daily_data</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/drilling/drilling-daily-data/export/</td>
+<td>DrillingDailyDataExportView</td>
+<td>drilling.drilling_daily_data</td>
+</tr>
+<tr>
+<td>GET / POST</td>
+<td>/api/qhse/activity-monitor/</td>
+<td>List (Search) + Create (Add).</td>
+<td>qhse.activity_monitor</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-monitor/suggest/</td>
+<td>Add-mode helper: suggested Schedule Date (last date for this</td>
+<td>qhse.activity_monitor</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-monitor/export/</td>
+<td>ActivityMonitorExportView</td>
+<td>qhse.activity_monitor</td>
+</tr>
+<tr>
+<td>GET / PATCH</td>
+<td>/api/qhse/activity-monitor/<int:pk>/</td>
+<td>ActivityMonitorDetailView</td>
+<td>qhse.activity_monitor</td>
+</tr>
+<tr>
+<td>GET / POST</td>
+<td>/api/qhse/mis-hse-return/</td>
+<td>Search (list) + Add (create).</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>GET / DELETE</td>
+<td>/api/qhse/mis-hse-return/<int:pk>/</td>
+<td>Retrieve (loads all six tabs in one call) + Delete.</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/qhse/mis-hse-return/<int:pk>/manhours/</td>
+<td>MisHseReturnManhoursView</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/qhse/mis-hse-return/<int:pk>/incidents/</td>
+<td>LTI Free Days is the only editable field on this tab — every other</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/qhse/mis-hse-return/<int:pk>/meetings/</td>
+<td>MisHseReturnMeetingsView</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/qhse/mis-hse-return/<int:pk>/activities/</td>
+<td>MisHseReturnActivitiesView</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/qhse/mis-hse-return/<int:pk>/environment/</td>
+<td>MisHseReturnEnvironmentView</td>
+<td>qhse.mis_hse_return</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/mis-hse-review/meta/</td>
+<td>MisHseReviewMetaView</td>
+<td>qhse.mis_hse_review</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/mis-hse-review/project-rigs/</td>
+<td>Rigs attached to a given Project Contract — populates the “Project</td>
+<td>qhse.mis_hse_review</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/mis-hse-review/</td>
+<td>MisHseReviewView</td>
+<td>qhse.mis_hse_review</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/mis-hse-review/print/</td>
+<td>MisHseReviewPrintView</td>
+<td>qhse.mis_hse_review</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-closure-analysis/</td>
+<td>Rig x gap-bucket pivot of completed Activity Monitor rows, scoped</td>
+<td>qhse.activity_closure_analysis</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-closure-analysis/drilldown/</td>
+<td>The list behind one pivot cell (or the whole filtered set, if</td>
+<td>qhse.activity_closure_analysis</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/activity-closure-analysis/export/</td>
+<td>ActivityClosureAnalysisExportView</td>
+<td>qhse.activity_closure_analysis</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/media/<path:path></td>
+<td>MediaFileView</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/auth/login-key/</td>
+<td>The public key and a one-time number the sign-in form encrypts with (core/login_crypto.py).</td>
+<td>Public</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/auth/token/</td>
+<td>Same JWT login as the stock simplejwt view, plus an audit trail</td>
+<td>—</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/auth/token/refresh/</td>
+<td>Takes a refresh type JSON web token and returns an access type JSON web</td>
+<td>—</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/auth/me/</td>
+<td>me</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/auth/logout/</td>
+<td>logout_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/dashboard/</td>
+<td>Landing-page data for the common dashboard. Deliberately open to any</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET / PUT</td>
+<td>/api/user-shortcuts/</td>
+<td>UserShortcutsView</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/users/</td>
+<td>Paginated, searchable list of Mst_User rows for the user picker.</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/users/<int:user_id>/perms/</td>
+<td>admin_user_perms_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/users/<int:user_id>/perms/save/</td>
+<td>admin_user_perms_save_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/users/<int:user_id>/toggle-admin/</td>
+<td>admin_user_admin_toggle_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/permission-presets/</td>
+<td>admin_permission_presets_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/permission-presets/create/</td>
+<td>admin_permission_preset_create_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>/api/admin/permission-presets/<int:preset_id>/delete/</td>
+<td>admin_permission_preset_delete_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/audit/facets/</td>
+<td>admin_audit_facets_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/audit/</td>
+<td>admin_audit_list_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/audit/history/</td>
+<td>Every logged change of one record, oldest first, with before/after for each.</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET / PUT</td>
+<td>/api/admin/history-settings/</td>
+<td>Which pages have History and revert switched on. One setting for the whole system (it lives on</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/audit/<int:entry_id>/revert/preview/</td>
+<td>What restoring to before/after this entry would change, with a plain reason if it can’t be done.</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/audit/<int:entry_id>/revert/</td>
+<td>admin_audit_revert_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/notices/live/</td>
+<td>What the home banner shows: notices that are published and between their start and end, pinned first</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/birthday-greeting/claim/</td>
+<td>{show: true, name} the first time this year the signed-in person asks on their birthday; {show: fals</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/banner/active/</td>
+<td>{“event”: today’s banner design} or {“event”: null} for the normal banner. <code>?preview=&lt;id&gt;</code> shows tha</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET / POST</td>
+<td>/api/sero/outfits/</td>
+<td>outfits_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>PATCH / DELETE</td>
+<td>/api/sero/outfits/<int:outfit_id>/</td>
+<td>outfit_detail_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/sero/settings/</td>
+<td>settings_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET / POST</td>
+<td>/api/admin/birthday-templates/</td>
+<td>GET: the templates. POST (multipart: file, name and the settings as plain fields): add one.</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/birthday-templates/preview/</td>
+<td>The template with a sample name drawn in it (a small JPEG), using the settings as they are in the ed</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>PATCH / DELETE</td>
+<td>/api/admin/birthday-templates/<int:template_id>/</td>
+<td>template_detail_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/birthday-mailer/overview/</td>
+<td>What the Birthday Mailer page shows in its ‘Mail setup’ panel, read from the trigger, the alert and</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/birthday-mailer/test-send/</td>
+<td>Sends ONE sample mail (“Test Person”) to the address given, and only to it (not to the alert’s recip</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET / POST</td>
+<td>/api/admin/holiday-events/</td>
+<td>GET ?when=upcoming|over|all &amp;q=<text>: the events. POST (multipart: file, name, subject, send_on, se</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/holiday-events/check-pictures/</td>
+<td>Looks, right now, for the picture file of every holiday event (not only the ones on screen): {“check</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>PATCH / DELETE</td>
+<td>/api/admin/holiday-events/<int:event_id>/</td>
+<td>PATCH: change the fields (JSON), and/or replace the picture (multipart with a <code>file</code>). DELETE: remov</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/holiday-mailer/overview/</td>
+<td>What the Holiday Mailer page shows in its ‘Mail setup’ panel, read from the trigger, the alert and t</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/holiday-mailer/test-send/</td>
+<td>Sends ONE event’s mail to the address given, and only to it (not to the alert’s recipients), to try</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/scheduled-mails/</td>
+<td>?section=upcoming|today|earlier &amp;job=<key> &amp;status=<status> &amp;q=<text> &amp;page=<n> &amp;page_size=<n></td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduled-mails/run-now/</td>
+<td>Runs the scheduler’s check right now, in this request (plan the next 7 days, send what is due). For</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/scheduler-status/</td>
+<td>The light status the sidebar dot polls once a minute: {“level”: ok|warning|critical, “title”, “probl</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduler-health/smtp-check/</td>
+<td>Checks now whether the default mail server can be reached (a connection and a hello; nothing is sent</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduled-mails/jobs/<str:job_key>/<str:state>/</td>
+<td>Pause or resume one automation. Paused: nothing is planned or sent for it (items already planned sta</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/email/</td>
+<td>The email an item sent (subject, who it went to, what the picture looked like, any error), read from</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/mails/</td>
+<td>Every mail one run sends. A run of Drilling Info Status / Not Entered is ONE item on the page but se</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/recipients/</td>
+<td>Who one item goes (or went) to: every To, Cc and Bcc recipient with where it comes from, resolved th</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/reports/rig-performance/</td>
+<td>report_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/reports/rig-performance/download/</td>
+<td>The month’s Excel file, as the daily mail attaches it (Export).</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/reports/rig-performance/rate-sheet/</td>
+<td>rate_sheet_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/reports/rig-performance/plan/</td>
+<td>Sets the rig’s plan for the month (the planned moves in hours, normal days, weights), creating the r</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/api/reports/rig-performance/ilm-terms/</td>
+<td>Sets the ILM terms of the rig on a project, creating them when it had none.</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/reports/rig-performance/plan/reopen/</td>
+<td>Reopens a closed month for a rig (its plan can be changed again). A reason is required and goes to t</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/reports/rig-performance/plan/close/</td>
+<td>Closes a month that has ended for one rig, with its plan as it stands.</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/report-mails/</td>
+<td>reports_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/report-mails/<str:key>/download/</td>
+<td>The report as it would be built right now, as the file (not sent to anyone). Needs Export.</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/report-mails/<str:key>/test-send/</td>
+<td>Sends the report as it would be sent now to ONE address (not to the alert’s recipients), marked [Tes</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/report-mails/<str:key>/run-now/</td>
+<td>Sends the report to the alert’s recipients straight away (Edit). It is recorded on Scheduled Mails a</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/report-mails/<str:key>/schedule/</td>
+<td>Sets the alert’s Next Mail date and Start Time (hour) for this report (Edit). Body: {“date”: “YYYY-M</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/skip/</td>
+<td>skip_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/unskip/</td>
+<td>unskip_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/send-now/</td>
+<td>send_now_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/scheduled-mails/<int:item_id>/resend/</td>
+<td>resend_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET / POST</td>
+<td>/api/admin/banner-assets/</td>
+<td>GET: the library. POST (multipart, field <code>file</code>, optional <code>name</code>): add a picture, or get back the on</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>/api/admin/banner-assets/<int:asset_id>/</td>
+<td>asset_detail_api</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/banner/assets/<int:asset_id>/file/</td>
+<td>The picture itself, for any signed-in user: the Home banner needs it. Sent with the checksum as ETag</td>
+<td>Signed-in user</td>
+</tr>
+<tr>
+<td>GET / PUT</td>
+<td>/api/admin/mail-redirect/</td>
+<td>GET: the redirect as it is now. PUT {enabled, redirect_to: [addresses], confirm: “CONFIRM REDIRECT U</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET / PUT</td>
+<td>/api/admin/mail-summary/</td>
+<td>admin_mail_summary_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/mail-summary/test/</td>
+<td>Sends the summary of the day so far to the chosen people, marked as a test. Uses what is saved on th</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/email-log/facets/</td>
+<td>admin_email_log_facets_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/email-log/</td>
+<td>admin_email_log_list_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/email-log/<int:pk>/body/</td>
+<td>The body of one logged email. The list leaves it out (a page of 30 mails with their HTML and picture</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/user-management/</td>
+<td>admin_user_management_list_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/user-management/<int:user_id>/</td>
+<td>admin_user_management_get_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/user-management/<int:user_id>/update/</td>
+<td>admin_user_management_update_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/login-security/</td>
+<td>Accounts waiting after too many wrong passwords, addresses flagged for trying many accounts, and how</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/login-security/unlock/</td>
+<td>admin_login_security_unlock_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST / DELETE</td>
+<td>/api/admin/user-management/<int:user_id>/photo/</td>
+<td>POST a picture to set the user’s profile picture (saved as mst_employee_images/<user id>_<n>.<ext>);</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/admin/user-management/designations/</td>
+<td>The working designations to pick from on the user form (active ones, plus none else).</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/user-management/create/</td>
+<td>admin_user_management_create_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/user-management/<int:user_id>/set-password/</td>
+<td>admin_user_management_set_password_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/user-management/<int:user_id>/remove-password/</td>
+<td>admin_user_management_remove_password_api</td>
+<td>App Admin</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/admin/user-management/<int:user_id>/toggle-active/</td>
+<td>admin_user_management_toggle_active_api</td>
+<td>App Admin</td>
+</tr>
+</tbody>
+</table>
+<div class="pn"><a class="prev" href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><small>Previous</small>R1 Rights matrix – page, module and menu key</a><a class="next" href="../reference/r3-legacy-validation-coverage-by-page.html"><small>Next</small>R3 Legacy validation coverage by page</a></div></article>
+<footer>SerosIS · Product description · built from the application, its code and the legacy validation tracker · December 2026</footer></main>
+<aside id="rail" aria-label="On this page"></aside></div>
+</div>
+<div id="finder" hidden><div class="fbox"><input id="q" type="search" placeholder="Search every page, chapter and reference…" autocomplete="off" aria-label="Search"><div id="results"></div><div class="fhint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script>window.SITE_BASE="../";</script>
+<script src="../assets/site.js"></script>
+</body></html>

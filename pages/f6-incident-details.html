@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Incident Details – SerosIS product description</title>
+<link rel="icon" href="../assets/favicon.ico">
+<script>try{var t=localStorage.getItem("seros-doc-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body style="--accent:#c0392b">
+<div class="progress" id="progress"></div>
+<input type="checkbox" id="navtoggle" hidden>
+<aside id="side"><a class="logo" href="../index.html" aria-label="SerosIS product description home"><span class="pill"><img src="../assets/seros-logo.png" alt="Seros"></span></a>
+<button type="button" class="find" id="openfind" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" id="tree" aria-label="Sections">
+<a class="item" href="../index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Start</a>
+<details class="grp"><summary>Overview<em>28</em></summary><ul class="sub">
+<li><a href="../chapters/01-what-serosis-is.html"><code>1</code>What SerosIS is</a></li>
+<li><a href="../chapters/02-how-it-is-built.html"><code>2</code>How it is built</a></li>
+<li><a href="../chapters/03-signing-in-and-access-control.html"><code>3</code>Signing in and access control</a></li>
+<li><a href="../chapters/04-how-a-screen-behaves-conventions-you-will-see-everywhere.html"><code>4</code>How a screen behaves (conventions you will see everywhere)</a></li>
+<li><a href="../chapters/05-how-validation-works.html"><code>5</code>How validation works</a></li>
+<li><a href="../chapters/06-data-conventions.html"><code>6</code>Data conventions</a></li>
+<li><a href="../chapters/07-approvals-notifications-and-mail.html"><code>7</code>Approvals, notifications and mail</a></li>
+<li><a href="../chapters/08-reports-and-exports-in-the-product.html"><code>8</code>Reports and exports in the product</a></li>
+<li><a href="../chapters/09-legacy-parity.html"><code>9</code>Legacy parity</a></li>
+<li><a href="../chapters/10-home-screen-banners-and-hidden-touches.html"><code>10</code>Home screen, banners and hidden touches</a></li>
+<li><a href="../chapters/11-security.html"><code>11</code>Security</a></li>
+<li><a href="../chapters/12-rig-personnel-how-the-people-side-fits-together.html"><code>12</code>Rig Personnel – how the people side fits together</a></li>
+<li><a href="../chapters/13-automatic-mails-and-the-scheduler.html"><code>13</code>Automatic mails and the scheduler</a></li>
+<li><a href="../chapters/14-search-shortcuts-and-small-touches.html"><code>14</code>Search, shortcuts and small touches</a></li>
+<li><a href="../chapters/15-how-mail-works-behind-the-screens.html"><code>15</code>How mail works behind the screens</a></li>
+<li><a href="../chapters/16-signing-in-sessions-and-passwords.html"><code>16</code>Signing in, sessions and passwords</a></li>
+<li><a href="../chapters/17-who-can-see-and-do-what.html"><code>17</code>Who can see and do what</a></li>
+<li><a href="../chapters/18-history-and-revert.html"><code>18</code>History and revert</a></li>
+<li><a href="../chapters/19-the-approval-workflow.html"><code>19</code>The approval workflow</a></li>
+<li><a href="../chapters/20-drilling-reports-and-the-numbers-derived-from-them.html"><code>20</code>Drilling reports and the numbers derived from them</a></li>
+<li><a href="../chapters/21-incidents-hazard-cards-and-hse-records.html"><code>21</code>Incidents, hazard cards and HSE records</a></li>
+<li><a href="../chapters/22-dashboards-and-analytics.html"><code>22</code>Dashboards and analytics</a></li>
+<li><a href="../chapters/23-exports-pdfs-and-uploaded-files.html"><code>23</code>Exports, PDFs and uploaded files</a></li>
+<li><a href="../chapters/24-rig-personnel-how-the-people-rules-work.html"><code>24</code>Rig Personnel: how the people rules work</a></li>
+<li><a href="../chapters/25-new-joiner-documents-onboarding-invites-and-offer-letters.html"><code>25</code>New-joiner documents: onboarding invites and offer letters</a></li>
+<li><a href="../chapters/26-the-home-screen-notices-and-banners.html"><code>26</code>The home screen, notices and banners</a></li>
+<li><a href="../chapters/27-masters-validation-and-legacy-data.html"><code>27</code>Masters, validation and legacy data</a></li>
+<li><a href="../chapters/28-planned-downtime.html"><code>28</code>Planned downtime</a></li>
+</ul></details>
+<p class="label">Modules</p>
+<a class="item" href="../modules/home-and-sign-in.html" style="--c:#1a3f7a"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>Home and sign-in</span><em>2</em></a>
+<a class="item" href="../modules/dashboards.html" style="--c:#2563eb"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Dashboards</span><em>13</em></a>
+<a class="item" href="../modules/masters.html" style="--c:#0f766e"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zm8 3v6c0 1.7-3 3-8 3s-8-1.3-8-3V6m16 6v6c0 1.7-3 3-8 3s-8-1.3-8-3v-6"/></svg><span>Masters</span><em>100</em></a>
+<a class="item" href="../modules/it-asset.html" style="--c:#7c3aed"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H4zM2 19h20"/></svg><span>IT Asset</span><em>5</em></a>
+<a class="item" href="../modules/drilling-details.html" style="--c:#b45309"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v12m-4-4l4 4 4-4M5 22h14"/></svg><span>Drilling Details</span><em>6</em></a>
+<details class="grp mod" open style="--c:#c0392b"><summary class="item cur"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>QHSE</span><em>22</em></summary>
+<a class="hublink" href="../modules/qhse.html">All 22 pages as cards</a><input class="filter" id="sidefilter" type="search" placeholder="Filter pages…" aria-label="Filter pages in this module">
+<details class="sg" open><summary>Rig Certificates<em>2</em></summary>
+<ul class="sub">
+<li><a href="../pages/f1-rig-certificates.html"><code>F.1</code>Rig Certificates</a></li>
+<li><a href="../pages/f2-rig-certificate-schedule.html"><code>F.2</code>Rig Certificate Schedule</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Activities &amp; Actions<em>3</em></summary>
+<ul class="sub">
+<li><a href="../pages/f3-activity-monitor.html"><code>F.3</code>Activity Monitor</a></li>
+<li><a href="../pages/f4-activity-closure-analysis.html"><code>F.4</code>Activity Closure Analysis</a></li>
+<li><a href="../pages/f5-corrective-actions-reporting.html"><code>F.5</code>Corrective Actions Reporting</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Incidents<em>4</em></summary>
+<ul class="sub">
+<li><a class="cur" aria-current="page" href="../pages/f6-incident-details.html"><code>F.6</code>Incident Details</a></li>
+<li><a href="../pages/f7-incident-root-cause.html"><code>F.7</code>Incident Root Cause</a></li>
+<li><a href="../pages/f8-incident-actions.html"><code>F.8</code>Incident Actions</a></li>
+<li><a href="../pages/f9-incident-register.html"><code>F.9</code>Incident Register</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Hazard &amp; Monthly Reports<em>3</em></summary>
+<ul class="sub">
+<li><a href="../pages/f10-hazard-id-card.html"><code>F.10</code>Hazard ID Card</a></li>
+<li><a href="../pages/f11-mis-monthly-hse-return.html"><code>F.11</code>MIS Monthly HSE Return</a></li>
+<li><a href="../pages/f12-monthly-hse-review.html"><code>F.12</code>Monthly HSE Review</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Drills &amp; Indicators<em>5</em></summary>
+<ul class="sub">
+<li><a href="../pages/f13-hse-drills-exercises.html"><code>F.13</code>HSE Drills / Exercises</a></li>
+<li><a href="../pages/f14-hse-weekly-drill.html"><code>F.14</code>HSE Weekly Drill</a></li>
+<li><a href="../pages/f15-hse-drill-report.html"><code>F.15</code>HSE Drill Report</a></li>
+<li><a href="../pages/f16-hse-leading-indicators.html"><code>F.16</code>HSE - Leading Indicators</a></li>
+<li><a href="../pages/f17-hse-lagging-indicators.html"><code>F.17</code>HSE - Lagging Indicators</a></li>
+</ul>
+</details>
+<details class="sg" open><summary>Training<em>5</em></summary>
+<ul class="sub">
+<li><a href="../pages/f18-training-group.html"><code>F.18</code>Training Group</a></li>
+<li><a href="../pages/f19-training-org.html"><code>F.19</code>Training Org</a></li>
+<li><a href="../pages/f20-training-certificate-to-rank-mapping.html"><code>F.20</code>Training Certificate to Rank Mapping</a></li>
+<li><a href="../pages/f21-training-log.html"><code>F.21</code>Training Log</a></li>
+<li><a href="../pages/f22-training-report.html"><code>F.22</code>Training Report</a></li>
+</ul>
+</details>
+</details>
+<a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
+<a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
+<a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
+<details class="grp"><summary>Reference<em>5</em></summary><ul class="sub">
+<li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
+<li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
+<li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
+<li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
+<li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+</ul></details></nav>
+<div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
+<div class="stage">
+<header class="top"><label for="navtoggle" class="burger" aria-label="Menu">☰</label><div class="crumbs"><a href="../index.html">Start</a> › <a href="../modules/qhse.html">QHSE</a> › <span>F.6 Incident Details</span></div><button type="button" class="find2" id="openfind2" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header>
+<div class="grid"><main id="main"><article class="content"><p class="kicker" style="color:#c0392b">QHSE · Incidents · F.6</p><h1>Incident Details</h1><table>
+<colgroup>
+<col style="width: 18%" />
+<col style="width: 82%" />
+</colgroup>
+<thead>
+<tr>
+<th>Item</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where</td>
+<td>QHSE › Incidents › Incident Details</td>
+</tr>
+<tr>
+<td>Route</td>
+<td><code>/qhse/incident-details</code></td>
+</tr>
+<tr>
+<td>Menu key / right</td>
+<td><code>qhse.incident_details</code> – View, Add, Edit, Delete, Export are granted separately per user</td>
+</tr>
+<tr>
+<td>Legacy form</td>
+<td>Incident Details</td>
+</tr>
+<tr>
+<td>Database tables</td>
+<td><code>incident</code></td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>/api/qhse/incidents/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Purpose.</strong> Where an incident, accident or near-miss is reported. One record per incident, with the location, nature, injury, causes, actions, financial loss and photographs. It numbers the incident automatically and e-mails the flash report to the mapped recipients.</p>
+<p><img loading="lazy" src="../img/screens/qhse__incident-details__page.jpg" class="shot" alt="Incident Details – Screen" /></p>
+<p><img loading="lazy" src="../img/screens/qhse__incident-details__new.jpg" class="shot" alt="Incident Details – New record" /></p>
+<p><img loading="lazy" src="../img/screens/qhse__incident-details__edit.jpg" class="shot" alt="Incident Details – Editing an existing record" /></p>
+<h2 id="what-the-screen-shows">What the screen shows</h2>
+<ul>
+<li><strong>List page:</strong> search (description, reported by, location…), filters Year, Rig, Severity, Injured (Yes/No); columns Rig Incident No., Date, Rig, Description, Severity, Injured. Row actions: <strong>Print Flash Report</strong>, <strong>Edit</strong>, <strong>Delete</strong> (asks for a reason). CSV export.</li>
+<li><strong>Form sections:</strong> Incident (Rig Incident No., Unit, Rig, Belongs To, incident date/time, reported date/time) · Location (Well No., Country, Operator, Drilling Superintendent, Safety Officer) · Nature (nature of accident/incident, severity <em>Actual</em> and <em>Potential</em> – Low/Medium/High) · Injury (person injured, belongs to, TP contractor, employee, name, rank, experience in months, up to four parts of body) · Causes (description 1000 chars, two immediate causes, immediate-cause description 500 chars) · Actions (rig operation, work location, contact/exposure type, corrective action 300 chars, preventive action 250 chars) · Financials (NPT hours, manhours, currency, loss amount) · Reporting (reported by, rank, comments 200 chars) · <strong>Photos</strong> (multi-upload with remove).</li>
+</ul>
+<h2 id="inputs">Inputs</h2>
+<p><em>Data fields saved through <code>/api/qhse/incidents/</code> (IncidentDetailSerializer):</em></p>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 22%" />
+<col style="width: 14%" />
+<col style="width: 8%" />
+<col style="width: 32%" />
+</colgroup>
+<thead>
+<tr>
+<th>Field</th>
+<th>API name</th>
+<th>Type</th>
+<th>Required</th>
+<th>Limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rig</td>
+<td>rig</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Rig Operation</td>
+<td>rig_operation</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_rig_operation</code></td>
+</tr>
+<tr>
+<td>Work Location</td>
+<td>work_location</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_work_location</code></td>
+</tr>
+<tr>
+<td>Contact / Exposure Type</td>
+<td>contact_expo_type</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_contact_exposure_type</code></td>
+</tr>
+<tr>
+<td>Unit</td>
+<td>unit_name</td>
+<td>Text</td>
+<td>No</td>
+<td>max 35 characters</td>
+</tr>
+<tr>
+<td>Rig Incident No.</td>
+<td>rig_incident_no</td>
+<td>Text</td>
+<td>No</td>
+<td>max 20 characters</td>
+</tr>
+<tr>
+<td>Incident Date</td>
+<td>incident_date</td>
+<td>Date &amp; time</td>
+<td>Yes</td>
+<td></td>
+</tr>
+<tr>
+<td>Well No.</td>
+<td>well_no</td>
+<td>Text</td>
+<td>No</td>
+<td>max 20 characters</td>
+</tr>
+<tr>
+<td>Drilling Superintendent</td>
+<td>drilling_superintendent</td>
+<td>Text</td>
+<td>No</td>
+<td>max 40 characters</td>
+</tr>
+<tr>
+<td>Safety Officer</td>
+<td>safety_officer</td>
+<td>Text</td>
+<td>No</td>
+<td>max 40 characters</td>
+</tr>
+<tr>
+<td>Incident Belongs To</td>
+<td>incident_party</td>
+<td>Text</td>
+<td>No</td>
+<td>max 3 characters</td>
+</tr>
+<tr>
+<td>Description (1000 chars)</td>
+<td>incident_descr</td>
+<td>Text</td>
+<td>Yes</td>
+<td>max 1000 characters</td>
+</tr>
+<tr>
+<td>Potential</td>
+<td>incident_severity_potential</td>
+<td>Text</td>
+<td>No</td>
+<td>max 1 characters</td>
+</tr>
+<tr>
+<td>Incident Severity: Actual</td>
+<td>incident_severity</td>
+<td>Text</td>
+<td>Yes</td>
+<td>max 1 characters</td>
+</tr>
+<tr>
+<td>Immediate Cause Description (500 chars)</td>
+<td>immediate_cause_descr</td>
+<td>Text</td>
+<td>No</td>
+<td>max 500 characters</td>
+</tr>
+<tr>
+<td>Corrective Action (300 chars)</td>
+<td>corrective_action</td>
+<td>Text</td>
+<td>No</td>
+<td>max 300 characters</td>
+</tr>
+<tr>
+<td>Preventive Action (250 chars)</td>
+<td>preventive_action</td>
+<td>Text</td>
+<td>No</td>
+<td>max 250 characters</td>
+</tr>
+<tr>
+<td>Loss in Hrs: NPT</td>
+<td>npt_hrs_loss</td>
+<td>Decimal number</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Manhours</td>
+<td>manhours_loss</td>
+<td>Decimal number</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Financial Loss Amount</td>
+<td>financial_loss_amt</td>
+<td>Whole number</td>
+<td>No</td>
+<td>min -2147483648; max 2147483647</td>
+</tr>
+<tr>
+<td>Exchange rate</td>
+<td>exchange_rate</td>
+<td>Decimal number</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Financial loss bc amt</td>
+<td>financial_loss_bc_amt</td>
+<td>Whole number</td>
+<td>No</td>
+<td>min -2147483648; max 2147483647</td>
+</tr>
+<tr>
+<td>Comments (200 chars)</td>
+<td>comments</td>
+<td>Text</td>
+<td>No</td>
+<td>max 200 characters</td>
+</tr>
+<tr>
+<td>Belongs To</td>
+<td>third_party</td>
+<td>Text</td>
+<td>No</td>
+<td>max 3 characters</td>
+</tr>
+<tr>
+<td>Incident Reported Date</td>
+<td>incident_reported_dt</td>
+<td>Date &amp; time</td>
+<td>No</td>
+<td></td>
+</tr>
+<tr>
+<td>Person Injured</td>
+<td>person_injured</td>
+<td>Text</td>
+<td>No</td>
+<td>max 1 characters</td>
+</tr>
+<tr>
+<td>Name of Person</td>
+<td>emp_name</td>
+<td>Text</td>
+<td>No</td>
+<td>max 75 characters</td>
+</tr>
+<tr>
+<td>Rank name</td>
+<td>rank_name</td>
+<td>Text</td>
+<td>No</td>
+<td>max 35 characters</td>
+</tr>
+<tr>
+<td>Total Rig/Field Exp (months)</td>
+<td>total_rig_exp_months</td>
+<td>Whole number</td>
+<td>No</td>
+<td>min -2147483648; max 2147483647</td>
+</tr>
+<tr>
+<td>Reported By</td>
+<td>reported_by</td>
+<td>Text</td>
+<td>No</td>
+<td>max 50 characters</td>
+</tr>
+<tr>
+<td>Dms path qhse</td>
+<td>dms_path_qhse</td>
+<td>Text</td>
+<td>No</td>
+<td>max 250 characters</td>
+</tr>
+<tr>
+<td>Country</td>
+<td>country</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_country</code></td>
+</tr>
+<tr>
+<td>Nature of Accident/Incident</td>
+<td>incident_type</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_incident_type</code></td>
+</tr>
+<tr>
+<td>Immediate Cause</td>
+<td>immediate_incident_cause</td>
+<td>Lookup</td>
+<td>Yes</td>
+<td>picks a record from <code>mst_incident_cause</code></td>
+</tr>
+<tr>
+<td>Immediate Cause 2</td>
+<td>immediate_incident_cause_2</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_incident_cause</code></td>
+</tr>
+<tr>
+<td>Currency</td>
+<td>financial_loss_currency</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_currency</code></td>
+</tr>
+<tr>
+<td>TP Contractor Name</td>
+<td>contractor</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_contractor</code></td>
+</tr>
+<tr>
+<td>Operator</td>
+<td>operator</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_operator</code></td>
+</tr>
+<tr>
+<td>Employee</td>
+<td>fs_emp</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_fs_employee</code></td>
+</tr>
+<tr>
+<td>Designation (Rank)</td>
+<td>rank</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Part Of Body Injured 1</td>
+<td>part_of_body_1</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_parts_of_body</code></td>
+</tr>
+<tr>
+<td>Part Of Body Injured 2</td>
+<td>part_of_body_2</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_parts_of_body</code></td>
+</tr>
+<tr>
+<td>Part Of Body Injured 3</td>
+<td>part_of_body_3</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_parts_of_body</code></td>
+</tr>
+<tr>
+<td>Part Of Body Injured 4</td>
+<td>part_of_body_4</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_parts_of_body</code></td>
+</tr>
+<tr>
+<td>Rank</td>
+<td>rptd_by_rank</td>
+<td>Lookup</td>
+<td>No</td>
+<td>picks a record from <code>mst_rank</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="backend-logic">Backend logic</h2>
+<ul>
+<li>Table <code>incident</code>; children <code>incident_root_cause</code>, <code>incident_action</code>, <code>incident_photo</code>.</li>
+<li><strong>Incident No. is automatic and restarts every Financial Year</strong> – MAX+1 within the financial year that the incident date falls in. If no financial year is configured for the date the save is refused.</li>
+<li><strong>Contractor is required exactly when the Injury section’s “Belongs To” is TP Contractors or Operator Contractors</strong> (the legacy control <code>ddlThird_Party</code>, not the top-level Incident Belongs To).</li>
+<li><strong>Soft delete:</strong> delete sets <code>marked_as_deleted = 'Y'</code> with the typed reason, and hides its photos, actions and root causes. Nothing is physically removed.</li>
+<li><strong>Photos:</strong> one file per upload call, named <code>&lt;incident id&gt;_&lt;sequence&gt;</code>; allowed types jpg, jpeg, bmp, gif, tiff, png.</li>
+<li><strong>Notification:</strong> after the create commits, if a Notification Trigger exists for this screen, an e-mail with the Incident Flash Report PDF attached is queued to the mapped recipients (silent no-op if none is configured).</li>
+<li>Create/update/delete are written to the audit trail with a field-level diff.</li>
+</ul>
+<h2 id="api-endpoints-used">API endpoints used</h2>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 34%" />
+<col style="width: 40%" />
+<col style="width: 14%" />
+</colgroup>
+<thead>
+<tr>
+<th>Method</th>
+<th>Path</th>
+<th>Purpose</th>
+<th>Right needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GET</td>
+<td>/api/qhse/incidents/</td>
+<td>List (search, filters, paging)</td>
+<td>View</td>
+</tr>
+<tr>
+<td>POST</td>
+<td>/api/qhse/incidents/</td>
+<td>Create</td>
+<td>Add</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/incidents/{id}/</td>
+<td>Open one record</td>
+<td>View</td>
+</tr>
+<tr>
+<td>PUT/PATCH</td>
+<td>/api/qhse/incidents/{id}/</td>
+<td>Update</td>
+<td>Edit</td>
+</tr>
+<tr>
+<td>DELETE</td>
+<td>/api/qhse/incidents/{id}/</td>
+<td>Delete</td>
+<td>Delete</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/incidents/{id}/check-delete/</td>
+<td>Pre-check: what depends on this record</td>
+<td>View</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/incidents/export/</td>
+<td>Export the current list (CSV/Excel)</td>
+<td>Export</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/incidents/{id}/flash-report/</td>
+<td>flash report</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/api/qhse/incidents/meta/</td>
+<td>meta</td>
+<td>Per action</td>
+</tr>
+<tr>
+<td>DELETE / POST</td>
+<td>/api/qhse/incidents/{id}/photos/</td>
+<td>One file per call (the frontend calls this once per selected</td>
+<td>Per action</td>
+</tr>
+</tbody>
+</table>
+<h2 id="validations">Validations</h2>
+<p><em>Messages the application can show</em> (red outline on the exact field where one applies):</p>
+<table>
+<colgroup>
+<col style="width: 12%" />
+<col style="width: 22%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr>
+<th>Checked in</th>
+<th>Field</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Server</td>
+<td>(page)</td>
+<td>file is required</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>contractor</td>
+<td>Contractor is required when Belongs To is TP Contractors or Operator Contractors.</td>
+</tr>
+<tr>
+<td>Server</td>
+<td>incident_date</td>
+<td>No financial year is configured for this date.</td>
+</tr>
+</tbody>
+</table>
+<p><em>Legacy rule coverage</em> – 35 rules from the legacy document for “Incident Details”: 26 browser + server, 2 browser, 2 not applicable, 4 server, 1 differs (by decision).</p>
+<table>
+<colgroup>
+<col style="width: 7%" />
+<col style="width: 30%" />
+<col style="width: 12%" />
+<col style="width: 51%" />
+</colgroup>
+<thead>
+<tr>
+<th>ID</th>
+<th>Legacy rule</th>
+<th>Handled</th>
+<th>How it behaves here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>V0143</td>
+<td>Rig: Select a Rig or enter the Unit Name.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: a rig or a unit name is required (rig no longer always required).</td>
+</tr>
+<tr>
+<td>V0144</td>
+<td>Rig/Unit Name: Do not select both Rig and Unit Name simultaneously.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: rig and unit together are refused.</td>
+</tr>
+<tr>
+<td>V0145</td>
+<td>Incident Date: Enter the Incident Date.</td>
+<td>Browser + server</td>
+<td>Required in the browser and on the server; the date picker stops at today.</td>
+</tr>
+<tr>
+<td>V0146</td>
+<td>Incident Date: The Incident Date should be less than or equal to the current date.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: future date/time refused.</td>
+</tr>
+<tr>
+<td>V0147</td>
+<td>Incident Date: Enter a valid Incident Date.</td>
+<td>Browser + server</td>
+<td>Invalid dates are refused by the date input and the server.</td>
+</tr>
+<tr>
+<td>V0148</td>
+<td>Incident Time: Enter the Incident Time.</td>
+<td>Browser</td>
+<td>Browser only: the server receives one date-time, so it cannot tell a blank time from 00:00.</td>
+</tr>
+<tr>
+<td>V0149</td>
+<td>Incident belongs to: Select the appropriate option.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: required, from the legacy list.</td>
+</tr>
+<tr>
+<td>V0150</td>
+<td>Incident Reported Date: Enter the Incident Reported Date.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: required.</td>
+</tr>
+<tr>
+<td>V0151</td>
+<td>Incident Reported Date: The Incident Reported Date should be greater than the Incident Date.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: reported may equal the incident time, not be earlier (decision 2026-10-12).</td>
+</tr>
+<tr>
+<td>V0152</td>
+<td>Incident Reported Time: Enter the Incident Reported Time.</td>
+<td>Browser</td>
+<td>Browser only, same reason as the incident time.</td>
+</tr>
+<tr>
+<td>V0153</td>
+<td>Nature of Accident/Incident: Select the Nature of Accident/Incident.</td>
+<td>Browser + server</td>
+<td>Server rule existed; browser check added.</td>
+</tr>
+<tr>
+<td>V0154</td>
+<td>Immediate Cause: Select the Immediate Cause.</td>
+<td>Browser + server</td>
+<td>Server rule existed; browser check added.</td>
+</tr>
+<tr>
+<td>V0155</td>
+<td>Rig Operation: Select the Rig Operation.</td>
+<td>Browser + server</td>
+<td>Server rule existed; browser check added (8 old rows have none).</td>
+</tr>
+<tr>
+<td>V0156</td>
+<td>Work Location: Select the Work Location.</td>
+<td>Browser + server</td>
+<td>Server rule existed; browser check added.</td>
+</tr>
+<tr>
+<td>V0157</td>
+<td>Contact/Expo Type: Select the Contact/Expo Type.</td>
+<td>Browser + server</td>
+<td>Server rule existed; browser check added (32 old rows have none).</td>
+</tr>
+<tr>
+<td>V0158</td>
+<td>Currency: Select the Currency.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: currency required when a loss amount is entered.</td>
+</tr>
+<tr>
+<td>V0159</td>
+<td>Description: Enter a description.</td>
+<td>Browser + server</td>
+<td>Server rule existed (max 1000); browser check added.</td>
+</tr>
+<tr>
+<td>V0160</td>
+<td>Contractor: Select the Contractor.</td>
+<td>Browser + server</td>
+<td>Server rule existed; browser check added; now only checked when injury/belongs-to/contractor change.</td>
+</tr>
+<tr>
+<td>V0161</td>
+<td>Name of Person: Enter the Name of the Person.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: when Person Injured = Yes.</td>
+</tr>
+<tr>
+<td>V0162</td>
+<td>Injured Person’s Designation: Select the Injured Person’s designation.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: when Person Injured = Yes.</td>
+</tr>
+<tr>
+<td>V0163</td>
+<td>Total Rig/Field Experience: Enter the total Rig/Field experience in months.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: when Person Injured = Yes (0 months is accepted).</td>
+</tr>
+<tr>
+<td>V0164</td>
+<td>Ensure at least one part of the body is injured.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: when Person Injured = Yes.</td>
+</tr>
+<tr>
+<td>V0165</td>
+<td>Resume: Enter the resume on DMS.</td>
+<td>Not applicable</td>
+<td>DMS not needed yet (decision 2026-10-12).</td>
+</tr>
+<tr>
+<td>V0166</td>
+<td>File Name: Enter the File Name.</td>
+<td>Not applicable</td>
+<td>DMS not needed yet (decision 2026-10-12).</td>
+</tr>
+<tr>
+<td>V0167</td>
+<td>CR_DT Field: This field defaults to the current date.</td>
+<td>Server</td>
+<td>Set by the server on create.</td>
+</tr>
+<tr>
+<td>V0168</td>
+<td>RIG_INCIDENT_NO: Forms a unique combination.</td>
+<td>Server</td>
+<td>Implemented 2026-10-12: Rig Incident No. unique per rig (non-deleted incidents).</td>
+</tr>
+<tr>
+<td>V0169</td>
+<td>MARKED_AS_DELETED: Default value is ‘N’.</td>
+<td>Differs (by decision)</td>
+<td>New rows get NULL instead of ‘N’; behaviour is the same. Left as is.</td>
+</tr>
+<tr>
+<td>V0170</td>
+<td>INCIDENT_DATE: Must be less than or equal to the current date.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: same as the front-end rule.</td>
+</tr>
+<tr>
+<td>V0171</td>
+<td>INCIDENT_NO: Must be greater than 0.</td>
+<td>Server</td>
+<td>Assigned by the server from 1 within the financial year.</td>
+</tr>
+<tr>
+<td>V0172</td>
+<td>INCIDENT_SEVERITY: Can be ‘H’, ‘M’, or ‘L’.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: H/M/L only on the server; the picker only offers those.</td>
+</tr>
+<tr>
+<td>V0173</td>
+<td>INCIDENT_SEVERITY_POTENTIAL: Can be ‘H’, ‘M’, or ‘L’.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: H/M/L only, and required.</td>
+</tr>
+<tr>
+<td>V0174</td>
+<td>INCIDENT_REPORTED_DT: Must be greater than or equal to the INCIDENT_DATE.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: equal allowed.</td>
+</tr>
+<tr>
+<td>V0175</td>
+<td>MARKED_AS_DELETED: Can be ‘N’ or ‘Y’.</td>
+<td>Server</td>
+<td>Only the delete action sets it.</td>
+</tr>
+<tr>
+<td>V0176</td>
+<td>PERSON_INJURED: Can be ‘N’ or ‘Y’.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: Y/N (blank accepted for old rows); the form only offers Yes/No.</td>
+</tr>
+<tr>
+<td>V0177</td>
+<td>Third_Party: Can be ‘0’, ‘1’, ‘2’, ‘10’, ‘30’, ‘308’, ‘309’, or ‘316’.</td>
+<td>Browser + server</td>
+<td>Implemented 2026-10-12: legacy list only; the dropdown only offers those.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="output-and-reports">Output and reports</h2>
+<ul>
+<li>Incident Flash Report PDF (one-page letterhead form with a number strip, sections and photos).</li>
+<li>CSV export of the list.</li>
+<li>E-mail notification with the flash report attached.</li>
+</ul>
+<p><em>Reports produced:</em></p>
+<table>
+<colgroup>
+<col style="width: 28%" />
+<col style="width: 72%" />
+</colgroup>
+<thead>
+<tr>
+<th>Report</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Incident Flash Report</td>
+<td>One-record PDF drawn with ReportLab: letterhead, incident number strip, titled sections for location, nature, injury, causes, actions, financials and photographs.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="relationships">Relationships</h2>
+<ul>
+<li>Rig, Financial Year, Country, Operator, Contractor, Incident Type, Incident Cause (×2), Rig Operation, Work Location, Contact/Exposure Type, Parts of Body (×4), Rank, Employee, Currency. Children: Root Cause, Actions, Photos.</li>
+</ul>
+<p><img loading="lazy" src="../img/diagrams/qhse__incident-details.png" class="diagram" alt="Related tables – Incident Details" /></p>
+<p><em>Dark box = this page’s table, grey = tables it looks up, green = tables that hang off it.</em></p>
+<h2 id="notes-and-limits">Notes and limits</h2>
+<ul>
+<li>Rig scoping by user mapping is not applied to this screen (known gap).</li>
+</ul>
+<div class="pn"><a class="prev" href="../pages/f5-corrective-actions-reporting.html"><small>Previous</small>F.5 Corrective Actions Reporting</a><a class="next" href="../pages/f7-incident-root-cause.html"><small>Next</small>F.7 Incident Root Cause</a></div></article>
+<footer>SerosIS · Product description · built from the application, its code and the legacy validation tracker · December 2026</footer></main>
+<aside id="rail" aria-label="On this page"></aside></div>
+</div>
+<div id="finder" hidden><div class="fbox"><input id="q" type="search" placeholder="Search every page, chapter and reference…" autocomplete="off" aria-label="Search"><div id="results"></div><div class="fhint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script>window.SITE_BASE="../";</script>
+<script src="../assets/site.js"></script>
+</body></html>

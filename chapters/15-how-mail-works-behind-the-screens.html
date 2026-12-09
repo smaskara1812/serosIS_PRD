@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How mail works behind the screens – SerosIS product description</title>
+<link rel="icon" href="../assets/favicon.ico">
+<script>try{var t=localStorage.getItem("seros-doc-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body style="--accent:#1a3f7a">
+<div class="progress" id="progress"></div>
+<input type="checkbox" id="navtoggle" hidden>
+<aside id="side"><a class="logo" href="../index.html" aria-label="SerosIS product description home"><span class="pill"><img src="../assets/seros-logo.png" alt="Seros"></span></a>
+<button type="button" class="find" id="openfind" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" id="tree" aria-label="Sections">
+<a class="item" href="../index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Start</a>
+<details class="grp" open><summary>Overview<em>28</em></summary><ul class="sub">
+<li><a href="../chapters/01-what-serosis-is.html"><code>1</code>What SerosIS is</a></li>
+<li><a href="../chapters/02-how-it-is-built.html"><code>2</code>How it is built</a></li>
+<li><a href="../chapters/03-signing-in-and-access-control.html"><code>3</code>Signing in and access control</a></li>
+<li><a href="../chapters/04-how-a-screen-behaves-conventions-you-will-see-everywhere.html"><code>4</code>How a screen behaves (conventions you will see everywhere)</a></li>
+<li><a href="../chapters/05-how-validation-works.html"><code>5</code>How validation works</a></li>
+<li><a href="../chapters/06-data-conventions.html"><code>6</code>Data conventions</a></li>
+<li><a href="../chapters/07-approvals-notifications-and-mail.html"><code>7</code>Approvals, notifications and mail</a></li>
+<li><a href="../chapters/08-reports-and-exports-in-the-product.html"><code>8</code>Reports and exports in the product</a></li>
+<li><a href="../chapters/09-legacy-parity.html"><code>9</code>Legacy parity</a></li>
+<li><a href="../chapters/10-home-screen-banners-and-hidden-touches.html"><code>10</code>Home screen, banners and hidden touches</a></li>
+<li><a href="../chapters/11-security.html"><code>11</code>Security</a></li>
+<li><a href="../chapters/12-rig-personnel-how-the-people-side-fits-together.html"><code>12</code>Rig Personnel – how the people side fits together</a></li>
+<li><a href="../chapters/13-automatic-mails-and-the-scheduler.html"><code>13</code>Automatic mails and the scheduler</a></li>
+<li><a href="../chapters/14-search-shortcuts-and-small-touches.html"><code>14</code>Search, shortcuts and small touches</a></li>
+<li><a class="cur" aria-current="page" href="../chapters/15-how-mail-works-behind-the-screens.html"><code>15</code>How mail works behind the screens</a></li>
+<li><a href="../chapters/16-signing-in-sessions-and-passwords.html"><code>16</code>Signing in, sessions and passwords</a></li>
+<li><a href="../chapters/17-who-can-see-and-do-what.html"><code>17</code>Who can see and do what</a></li>
+<li><a href="../chapters/18-history-and-revert.html"><code>18</code>History and revert</a></li>
+<li><a href="../chapters/19-the-approval-workflow.html"><code>19</code>The approval workflow</a></li>
+<li><a href="../chapters/20-drilling-reports-and-the-numbers-derived-from-them.html"><code>20</code>Drilling reports and the numbers derived from them</a></li>
+<li><a href="../chapters/21-incidents-hazard-cards-and-hse-records.html"><code>21</code>Incidents, hazard cards and HSE records</a></li>
+<li><a href="../chapters/22-dashboards-and-analytics.html"><code>22</code>Dashboards and analytics</a></li>
+<li><a href="../chapters/23-exports-pdfs-and-uploaded-files.html"><code>23</code>Exports, PDFs and uploaded files</a></li>
+<li><a href="../chapters/24-rig-personnel-how-the-people-rules-work.html"><code>24</code>Rig Personnel: how the people rules work</a></li>
+<li><a href="../chapters/25-new-joiner-documents-onboarding-invites-and-offer-letters.html"><code>25</code>New-joiner documents: onboarding invites and offer letters</a></li>
+<li><a href="../chapters/26-the-home-screen-notices-and-banners.html"><code>26</code>The home screen, notices and banners</a></li>
+<li><a href="../chapters/27-masters-validation-and-legacy-data.html"><code>27</code>Masters, validation and legacy data</a></li>
+<li><a href="../chapters/28-planned-downtime.html"><code>28</code>Planned downtime</a></li>
+</ul></details>
+<p class="label">Modules</p>
+<a class="item" href="../modules/home-and-sign-in.html" style="--c:#1a3f7a"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>Home and sign-in</span><em>2</em></a>
+<a class="item" href="../modules/dashboards.html" style="--c:#2563eb"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Dashboards</span><em>13</em></a>
+<a class="item" href="../modules/masters.html" style="--c:#0f766e"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zm8 3v6c0 1.7-3 3-8 3s-8-1.3-8-3V6m16 6v6c0 1.7-3 3-8 3s-8-1.3-8-3v-6"/></svg><span>Masters</span><em>100</em></a>
+<a class="item" href="../modules/it-asset.html" style="--c:#7c3aed"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H4zM2 19h20"/></svg><span>IT Asset</span><em>5</em></a>
+<a class="item" href="../modules/drilling-details.html" style="--c:#b45309"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v12m-4-4l4 4 4-4M5 22h14"/></svg><span>Drilling Details</span><em>6</em></a>
+<a class="item" href="../modules/qhse.html" style="--c:#c0392b"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>QHSE</span><em>22</em></a>
+<a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
+<a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
+<a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
+<details class="grp"><summary>Reference<em>5</em></summary><ul class="sub">
+<li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
+<li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
+<li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
+<li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
+<li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+</ul></details></nav>
+<div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
+<div class="stage">
+<header class="top"><label for="navtoggle" class="burger" aria-label="Menu">☰</label><div class="crumbs"><a href="../index.html">Start</a> › <a href="../index.html#overview">Overview chapters</a> › <span>15. How mail works behind the screens</span></div><button type="button" class="find2" id="openfind2" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header>
+<div class="grid"><main id="main"><article class="content"><p class="kicker">Overview · chapter 15 of 28</p><h1>How mail works behind the screens</h1><p>This chapter follows one mail from the moment something asks for it to the moment it is recorded. It describes what the system does, not how a page looks; the pages involved are in the Admin module (<em>Mail Controls</em>, <em>Scheduled Mails</em>, <em>Email Log</em>, <em>Notification Triggers</em>, <em>Alert Details</em>) and chapter 13 lists every automatic mail.</p>
+<h4 id="three-ways-a-mail-is-born">Three ways a mail is born</h4>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Kind</th>
+<th>What starts it</th>
+<th>Who decides the recipients</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Approval mail</strong> (Drilling Report today)</td>
+<td>A person finalizes, approves, rejects or sends a report back</td>
+<td>A fixed rule in code, plus extras from <em>Mail Recipient Mapping</em></td>
+</tr>
+<tr>
+<td><strong>Event mail</strong> (for example “incident created”)</td>
+<td>A page action asks the trigger list “does anything fire on this?”</td>
+<td>Whoever is listed under <em>Alert To Users</em> for the alert tied to that trigger</td>
+</tr>
+<tr>
+<td><strong>Automatic mail</strong> (birthdays, holidays, registers, per-rig alerts, the daily summary)</td>
+<td>The scheduler, on a clock</td>
+<td>The alert’s recipients, and for per-rig alerts the rig’s rows in <em>Rig Alert Recipients</em></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Approval recipients.</strong> <em>Finalize</em>: To = the rig’s level-1 approvers who have <em>receive mail</em> switched on; Cc = the creator, always. <em>Approve, Reject, Send back</em>: To = the report’s creator and every other approver mapped to that rig except the person who acted; Cc = the person who acted, always. <em>Revise – self</em> sends nothing. Whatever <em>Mail Recipient Mapping</em> holds for that approval and event is merged in, each person as To, Cc or Bcc as their row says. Duplicates are removed.</p>
+<p><strong>Event recipients.</strong> A page action never carries a mail id. It names the trigger point and the action (for example <em>QHSE → Incident Details</em>, <em>Create</em>). A <em>Notification Triggers</em> row connects that pair to an alert; the alert’s <em>Alert To Users</em> are the recipients. The form only offers the pairs the application knows, so a typo cannot create a trigger that silently never fires. Adding a new “notify on X” feature therefore means adding the pair to the application’s list and one data row, not a new hard-coded number.</p>
+<h4 id="the-one-mailer-every-mail-goes-through">The one mailer every mail goes through</h4>
+<p>Whatever started it, the mail is handed to a single mailer that does the same steps in the same order:</p>
+<ol type="1">
+<li><strong>Clean the recipient lists</strong> – blanks are dropped and To, Cc and Bcc are kept separate.</li>
+<li><strong>Mail redirect check</strong> – if redirect is on (set on <em>Mail Controls</em>; the server’s <code>.env</code> is only the backup, and a saved page setting wins), every mail goes only to the test addresses, as To with no Cc or Bcc. The subject starts with <em>[Redirected]</em> and the body opens with a notice naming who the mail was really meant for. If redirect is on but no test address is set, <strong>nothing is sent</strong> and the E-mail Log says so. The setting is cached for 10 seconds, because the website and the scheduler are separate processes; a change made on the page reaches the other within that time.</li>
+<li><strong>First attempt, as the sender.</strong> Approval and event mail goes out <em>as the person who acted</em>, through the mail relay, using the password they typed at sign-in. That password is kept encrypted, written at sign-in, deleted at sign-out and ignored once older than the longest a session can live (two days at most). Automatic mail uses the sending account set up for it instead.</li>
+<li><strong>Fallback.</strong> If the sender has no stored password, or the first attempt fails for any reason, the mail is tried <strong>once more</strong> through the shared company account, with <em>From</em> switched to that account (the relay only accepts a <em>From</em> that matches who logged in). Sending never fails for the missing password; the E-mail Log shows the fallback was used.</li>
+<li><strong>Record.</strong> Every attempt, success or failure, writes one <strong>E-mail Log</strong> row: subject, body, recipients (Cc and Bcc marked), sender used, trigger, whether it succeeded, the error, whether the fallback was used, attachment names and who triggered it.</li>
+</ol>
+<p>A failed send is logged but <strong>never raised</strong>: an approval or an incident is never blocked because its mail could not go out. Approval and event mail is sent on a <strong>background thread</strong> so a slow mail server never makes the person wait on the screen; automatic mail is sent by the scheduler itself, which is already off the screen’s thread. Test machines can print mail to the server console instead of sending it.</p>
+<h4 id="the-schedulers-loop">The scheduler’s loop</h4>
+<p>The scheduler is its own process (<code>manage.py run_scheduler</code>, a Windows service in production). Each run, which starts at the top of the hour and then every 5, 10, 15, 20, 30 or 60 minutes (30 unless changed; any other value is read as 30):</p>
+<ol type="1">
+<li><strong>Takes a lock</strong> so two copies can never run at once. A lock older than 50 minutes is treated as left behind by a copy that died.</li>
+<li>For each switched-on job, <strong>plans</strong> the coming days (today and tomorrow for most jobs, 7 days for the earlier ones), <strong>sends</strong> what is due, <strong>marks</strong> what was missed and <strong>retries</strong> what failed.</li>
+<li><strong>Records</strong> the result and writes a heartbeat.</li>
+</ol>
+<p>While a planned downtime is running with <em>hold automatic mails</em> on, the scheduler skips all mail jobs for that run (chapter 28); its own downtime step still runs. A job that raises an error is logged and does not stop the others. A mail due at a set time goes out on the first run at or after it, so a shorter interval only makes it later by less. A failed mail is retried at most once an hour, up to the configured number of extra tries.</p>
+<p>Each job (birthday, holiday, HAZ ID register, rig rate break-up, activity monitor, open incident actions, daily operations update, drilling info not entered, drilling info status, hazard card not entered, rig performance, daily mail summary) supplies four things: when to plan, how to attempt one item, how to resend it and how to describe itself on the <em>Scheduled Mails</em> page. The shared engine does everything else, so a new automatic mail is one new job and one alert, not a new engine.</p>
+<h4 id="when-something-goes-wrong">When something goes wrong</h4>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr>
+<th>Situation</th>
+<th>What the system does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One automatic mail fails</td>
+<td>Retried at most once an hour; after the last try the <strong>error mail</strong> goes to the error recipients. One error mail per failed item.</td>
+</tr>
+<tr>
+<td>A whole job run fails</td>
+<td>One error mail per job per day at most, so a broken job does not fill a mailbox.</td>
+</tr>
+<tr>
+<td>Nobody is set to receive error mails</td>
+<td>Nothing is sent; the problem is only logged. A failure to send the error mail itself is only logged and never stops the scheduler.</td>
+</tr>
+<tr>
+<td>The scheduler has stopped</td>
+<td>The <strong>watchdog</strong> (<code>check_scheduler_health</code>, a separate Task Scheduler job every 15 minutes) sees the missing heartbeat, records a health event and mails IT. One problem is one mail; a “back to normal” mail follows when it recovers.</td>
+</tr>
+<tr>
+<td>The mail server cannot be reached</td>
+<td>The watchdog counts failed checks; two in a row (about 30 minutes) make it a reportable problem.</td>
+</tr>
+<tr>
+<td>Mail is piling up that should have gone</td>
+<td>Shown on <em>Scheduled Mails</em> and as a dot on the sidebar.</td>
+</tr>
+<tr>
+<td>A development machine</td>
+<td>Health mail goes out only when health alerts are switched on, so a test machine never writes to IT.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="the-daily-mail-summary">The daily mail summary</h4>
+<p>An optional automation (off until switched on in <em>Mail Controls</em>). Once a day, at the chosen time, it sends one mail listing everything sent since the <strong>last summary that went out</strong> (the first one covers the last 24 hours, never more than 3 days, so a late run or a pause neither loses nor repeats mail). It reads the E-mail Log, leaves out summary mails themselves, puts <strong>failures first</strong> and says in red when redirect is on. <em>Grouped</em> (the default) gives one row per mail type with counts and up to three example subjects; otherwise one row per mail, at most 200. A day with no mail still sends a short “no mail was sent” note unless switched off; if that note is missing, the scheduler was not running. Switched on when today’s time has already passed by more than one run, it waits for tomorrow instead of sending late.</p>
+<h4 id="where-to-look-when-a-mail-did-not-arrive">Where to look when a mail did not arrive</h4>
+<ol type="1">
+<li><strong>E-mail Log</strong> – is there a row? <em>Success</em> with <em>fallback used</em> means it went from the shared account. An error means the mail server refused it.</li>
+<li><strong>Mail Controls</strong> – is redirect on? The mail may have gone to the test addresses; the log row shows the redirected recipients and the subject starts <em>[Redirected]</em>.</li>
+<li><strong>Scheduled Mails</strong> (automatic mail) – was it planned, paused, skipped or missed?</li>
+<li><strong>Alert Details and Alert To Users</strong> – is the alert active, is its <em>Next mail</em> date reached, is the recipient’s from/to date current?</li>
+<li><strong>Sidebar health dot</strong> – is the scheduler alive?</li>
+</ol>
+<div class="pn"><a class="prev" href="../chapters/14-search-shortcuts-and-small-touches.html"><small>Previous</small>14. Search, shortcuts and small touches</a><a class="next" href="../chapters/16-signing-in-sessions-and-passwords.html"><small>Next</small>16. Signing in, sessions and passwords</a></div></article>
+<footer>SerosIS · Product description · built from the application, its code and the legacy validation tracker · December 2026</footer></main>
+<aside id="rail" aria-label="On this page"></aside></div>
+</div>
+<div id="finder" hidden><div class="fbox"><input id="q" type="search" placeholder="Search every page, chapter and reference…" autocomplete="off" aria-label="Search"><div id="results"></div><div class="fhint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script>window.SITE_BASE="../";</script>
+<script src="../assets/site.js"></script>
+</body></html>
