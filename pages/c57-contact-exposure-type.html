@@ -229,12 +229,13 @@
 <a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
 <a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
 <a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
-<details class="grp"><summary>Reference<em>5</em></summary><ul class="sub">
+<details class="grp"><summary>Reference<em>6</em></summary><ul class="sub">
 <li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
 <li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
 <li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
 <li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
 <li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+<li><a href="../reference/r6-which-page-touches-which-database-tables.html"><code>R6</code>Which page touches which database tables</a></li>
 </ul></details></nav>
 <div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
 <div class="stage">
@@ -268,8 +269,12 @@
 <td>Contact Exposure Type</td>
 </tr>
 <tr>
-<td>Database tables</td>
+<td>Saves to (main tables)</td>
 <td><code>mst_contact_exposure_type</code></td>
+</tr>
+<tr>
+<td>Backend code</td>
+<td><code>core.masters_views.MstContactExposureTypeViewSet</code></td>
 </tr>
 <tr>
 <td>API</td>

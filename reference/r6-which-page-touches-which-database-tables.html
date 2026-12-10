@@ -1,0 +1,2489 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which page touches which database tables – SerosIS product description</title>
+<link rel="icon" href="../assets/favicon.ico">
+<script>try{var t=localStorage.getItem("seros-doc-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="stylesheet" href="../assets/site.css">
+</head><body style="--accent:#1a3f7a">
+<div class="progress" id="progress"></div>
+<input type="checkbox" id="navtoggle" hidden>
+<aside id="side"><a class="logo" href="../index.html" aria-label="SerosIS product description home"><span class="pill"><img src="../assets/seros-logo.png" alt="Seros"></span></a>
+<button type="button" class="find" id="openfind" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+<nav class="nav" id="tree" aria-label="Sections">
+<a class="item" href="../index.html"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg>Start</a>
+<details class="grp"><summary>Overview<em>28</em></summary><ul class="sub">
+<li><a href="../chapters/01-what-serosis-is.html"><code>1</code>What SerosIS is</a></li>
+<li><a href="../chapters/02-how-it-is-built.html"><code>2</code>How it is built</a></li>
+<li><a href="../chapters/03-signing-in-and-access-control.html"><code>3</code>Signing in and access control</a></li>
+<li><a href="../chapters/04-how-a-screen-behaves-conventions-you-will-see-everywhere.html"><code>4</code>How a screen behaves (conventions you will see everywhere)</a></li>
+<li><a href="../chapters/05-how-validation-works.html"><code>5</code>How validation works</a></li>
+<li><a href="../chapters/06-data-conventions.html"><code>6</code>Data conventions</a></li>
+<li><a href="../chapters/07-approvals-notifications-and-mail.html"><code>7</code>Approvals, notifications and mail</a></li>
+<li><a href="../chapters/08-reports-and-exports-in-the-product.html"><code>8</code>Reports and exports in the product</a></li>
+<li><a href="../chapters/09-legacy-parity.html"><code>9</code>Legacy parity</a></li>
+<li><a href="../chapters/10-home-screen-banners-and-hidden-touches.html"><code>10</code>Home screen, banners and hidden touches</a></li>
+<li><a href="../chapters/11-security.html"><code>11</code>Security</a></li>
+<li><a href="../chapters/12-rig-personnel-how-the-people-side-fits-together.html"><code>12</code>Rig Personnel – how the people side fits together</a></li>
+<li><a href="../chapters/13-automatic-mails-and-the-scheduler.html"><code>13</code>Automatic mails and the scheduler</a></li>
+<li><a href="../chapters/14-search-shortcuts-and-small-touches.html"><code>14</code>Search, shortcuts and small touches</a></li>
+<li><a href="../chapters/15-how-mail-works-behind-the-screens.html"><code>15</code>How mail works behind the screens</a></li>
+<li><a href="../chapters/16-signing-in-sessions-and-passwords.html"><code>16</code>Signing in, sessions and passwords</a></li>
+<li><a href="../chapters/17-who-can-see-and-do-what.html"><code>17</code>Who can see and do what</a></li>
+<li><a href="../chapters/18-history-and-revert.html"><code>18</code>History and revert</a></li>
+<li><a href="../chapters/19-the-approval-workflow.html"><code>19</code>The approval workflow</a></li>
+<li><a href="../chapters/20-drilling-reports-and-the-numbers-derived-from-them.html"><code>20</code>Drilling reports and the numbers derived from them</a></li>
+<li><a href="../chapters/21-incidents-hazard-cards-and-hse-records.html"><code>21</code>Incidents, hazard cards and HSE records</a></li>
+<li><a href="../chapters/22-dashboards-and-analytics.html"><code>22</code>Dashboards and analytics</a></li>
+<li><a href="../chapters/23-exports-pdfs-and-uploaded-files.html"><code>23</code>Exports, PDFs and uploaded files</a></li>
+<li><a href="../chapters/24-rig-personnel-how-the-people-rules-work.html"><code>24</code>Rig Personnel: how the people rules work</a></li>
+<li><a href="../chapters/25-new-joiner-documents-onboarding-invites-and-offer-letters.html"><code>25</code>New-joiner documents: onboarding invites and offer letters</a></li>
+<li><a href="../chapters/26-the-home-screen-notices-and-banners.html"><code>26</code>The home screen, notices and banners</a></li>
+<li><a href="../chapters/27-masters-validation-and-legacy-data.html"><code>27</code>Masters, validation and legacy data</a></li>
+<li><a href="../chapters/28-planned-downtime.html"><code>28</code>Planned downtime</a></li>
+</ul></details>
+<p class="label">Modules</p>
+<a class="item" href="../modules/home-and-sign-in.html" style="--c:#1a3f7a"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v9a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1z"/></svg><span>Home and sign-in</span><em>2</em></a>
+<a class="item" href="../modules/dashboards.html" style="--c:#2563eb"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg><span>Dashboards</span><em>13</em></a>
+<a class="item" href="../modules/masters.html" style="--c:#0f766e"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 8 1.3 8 3s-3 3-8 3-8-1.3-8-3 3-3 8-3zm8 3v6c0 1.7-3 3-8 3s-8-1.3-8-3V6m16 6v6c0 1.7-3 3-8 3s-8-1.3-8-3v-6"/></svg><span>Masters</span><em>100</em></a>
+<a class="item" href="../modules/it-asset.html" style="--c:#7c3aed"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H4zM2 19h20"/></svg><span>IT Asset</span><em>5</em></a>
+<a class="item" href="../modules/drilling-details.html" style="--c:#b45309"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v12m-4-4l4 4 4-4M5 22h14"/></svg><span>Drilling Details</span><em>6</em></a>
+<a class="item" href="../modules/qhse.html" style="--c:#c0392b"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg><span>QHSE</span><em>22</em></a>
+<a class="item" href="../modules/rig-personnel.html" style="--c:#0e7490"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 11a4 4 0 10-8 0 4 4 0 008 0zM4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Rig Personnel</span><em>20</em></a>
+<a class="item" href="../modules/reports.html" style="--c:#475569"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5"/></svg><span>Reports</span><em>4</em></a>
+<a class="item" href="../modules/admin.html" style="--c:#9d174d"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm0-6v3m0 14v3M2 12h3m14 0h3"/></svg><span>Admin</span><em>17</em></a>
+<details class="grp" open><summary>Reference<em>6</em></summary><ul class="sub">
+<li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
+<li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
+<li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
+<li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
+<li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+<li><a class="cur" aria-current="page" href="../reference/r6-which-page-touches-which-database-tables.html"><code>R6</code>Which page touches which database tables</a></li>
+</ul></details></nav>
+<div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
+<div class="stage">
+<header class="top"><label for="navtoggle" class="burger" aria-label="Menu">☰</label><div class="crumbs"><a href="../index.html">Start</a> › <a href="../index.html#reference">Reference</a> › <span>Which page touches which database tables</span></div><button type="button" class="find2" id="openfind2" aria-label="Search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button></header>
+<div class="grid"><main id="main"><article class="content"><p class="kicker">Reference · R6</p><h1>Which page touches which database tables</h1><p>Use this to follow data in the database. It is <strong>generated</strong> by <code>backend/scripts/build_page_tables.py</code> (rerun it after adding or changing a page) from the frontend pages and the backend code that serves them; the same list is in <code>backend/docs/page_tables.md</code> and as JSON in the product-document data folder.</p>
+<ul>
+<li><strong>Saves to</strong> = the table the page’s list and form write to (the viewset’s model).</li>
+<li><strong>Other tables its code touches</strong> = every other table named in the code that serves the page and in the helper functions it calls. Some of these are only read, and a shared helper can add a table the page uses indirectly, so treat it as <em>where to look</em>, not as an exact trace.</li>
+<li><strong>Reads for dropdowns</strong> = tables the page only reads to fill its pick-lists.</li>
+<li>Sign-in, rights, audit and mail-log tables are written by every page and are listed only on the Admin pages that manage them.</li>
+<li>Table names are the real database names (the model’s <code>db_table</code>); hr tables start <code>hr_</code>.</li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 20%" />
+<col style="width: 36%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Page</th>
+<th>Saves to</th>
+<th>Other tables its code touches</th>
+<th>Reads for dropdowns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Approval Code<br><code>/masters/approval-codes</code></td>
+<td><code>mst_approval_code</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Approver Mapping<br><code>/admin/approver-mapping</code></td>
+<td><code>approver_mapping</code>, <code>mst_user</code></td>
+<td><code>approver_mapping_dtl</code>, <code>drilling_dtl_ops</code></td>
+<td><code>mst_approval_code</code>, <code>mst_department</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Audit Trail<br><code>/admin/audit-trail</code></td>
+<td><code>sys_audit_log</code></td>
+<td><code>sys_menu</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Banner Events<br><code>/admin/banner-events</code></td>
+<td><code>banner_event</code></td>
+<td><code>banner_asset</code>, <code>mst_user</code>, <code>sero_outfit</code>, <code>sys_user_profile</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Birthday Mailer<br><code>/admin/birthday-mailer</code></td>
+<td><code>birthday_person</code></td>
+<td><code>birthday_template</code>, <code>mail_alert_to_user</code>, <code>mst_user</code>, <code>notification_trigger</code>, <code>sys_user_profile</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Customise Sero<br><code>/admin/customise-sero</code></td>
+<td>—</td>
+<td><code>banner_event</code>, <code>mst_user</code>, <code>sero_outfit</code>, <code>sero_setting</code>, <code>sys_user_profile</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Email Log<br><code>/admin/email-log</code></td>
+<td><code>sys_email_log</code></td>
+<td><code>mst_user</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>History and Revert<br><code>/admin/history-revert</code></td>
+<td><code>sys_audit_log</code></td>
+<td><code>sys_menu</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Holiday Mailer<br><code>/admin/holiday-mailer</code></td>
+<td>—</td>
+<td><code>holiday_event</code>, <code>mail_alert_to_user</code>, <code>mst_user</code>, <code>notification_trigger</code>, <code>sys_user_profile</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Login Security<br><code>/admin/login-security</code></td>
+<td><code>sys_login_attempt</code></td>
+<td><code>sys_audit_log</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Mail Controls<br><code>/admin/mail-controls</code></td>
+<td>—</td>
+<td><code>mail_redirect_setting</code>, <code>mail_summary_setting</code>, <code>mst_user</code>, <code>sched_health_event</code>, <code>sched_heartbeat</code>, <code>sched_item</code>, <code>sched_job</code>, <code>sys_user_profile</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Notice Board<br><code>/admin/notice-board</code></td>
+<td><code>notice_board</code></td>
+<td><code>mst_rig</code>, <code>mst_user</code>, <code>notice_audience</code>, <code>sys_menu</code>, <code>sys_user_permissions</code>, <code>sys_user_profile</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Planned Downtime<br><code>/admin/downtime</code></td>
+<td><code>downtime</code></td>
+<td><code>mst_user</code>, <code>notice_board</code>, <code>sys_user_profile</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Report Mails<br><code>/admin/report-mails</code></td>
+<td>—</td>
+<td><code>mail_alert_dtl</code>, <code>mail_alert_to_user</code>, <code>notification_trigger</code>, <code>sched_item</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Scheduled Mails<br><code>/admin/scheduled-mails</code></td>
+<td>—</td>
+<td><code>downtime</code>, <code>mail_alert_dtl</code>, <code>notification_trigger</code>, <code>sched_health_event</code>, <code>sched_heartbeat</code>, <code>sched_item</code>, <code>sched_job</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>User Management<br><code>/admin/user-management</code></td>
+<td><code>mst_user</code>, <code>mst_user_password</code>, <code>sys_user_profile</code></td>
+<td><code>mail_alert_to_user</code>, <code>mst_company</code>, <code>mst_working_designation</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>User Rights<br><code>/admin/user-rights</code></td>
+<td><code>sys_user_permissions</code>, <code>sys_user_profile</code>, <code>sys_permission_preset</code></td>
+<td><code>mst_user</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Compliance Radar<br><code>/dashboards/compliance-radar</code></td>
+<td>—</td>
+<td><code>activity_monitor</code>, <code>incident</code>, <code>incident_action</code>, <code>mst_rig</code>, <code>other_qhse_action</code>, <code>rig_cert</code>, <code>rig_cert_schedule</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Contract Exposure<br><code>/dashboards/contract-exposure</code></td>
+<td>—</td>
+<td><code>drilling_dtl_ops</code>, <code>mst_rig</code>, <code>project_contract_dtl</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling Performance<br><code>/dashboards/drilling-performance</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_dtl_ops</code>, <code>mst_drilling_operation</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Employee Dashboard<br><code>/dashboards/employee</code></td>
+<td>—</td>
+<td><code>fs_catg_to_rank_mapping</code>, <code>hr_fs_emp_exit_dtl</code>, <code>hr_fs_emp_to_cc_mapping</code>, <code>mst_financial_year</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_leaving_reason</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Fleet Operating Picture<br><code>/dashboards/fleet-operating-picture</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_hdr</code>, <code>mst_rig</code>, <code>project_contract_dtl</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Fuel and Water<br><code>/dashboards/fuel-water</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>IT Asset Overview<br><code>/dashboards/it-asset-overview</code></td>
+<td>—</td>
+<td><code>mst_it_asset</code>, <code>mst_it_asset_type</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Incident Dashboard<br><code>/dashboards/incident-dashboard</code></td>
+<td>—</td>
+<td><code>incident</code>, <code>incident_action</code>, <code>incident_root_cause</code>, <code>mst_contact_exposure_type</code>, <code>mst_financial_year</code>, <code>mst_incident_cause</code>, <code>mst_incident_type</code>, <code>mst_parts_of_body</code>, <code>mst_rank</code>, <code>mst_rig</code>, <code>mst_rig_operation</code>, <code>mst_rig_type</code>, <code>mst_work_location</code>, <code>other_qhse_action</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>NPT Analysis<br><code>/dashboards/npt-analysis</code></td>
+<td>—</td>
+<td><code>drilling_dtl_ops</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Moves<br><code>/dashboards/rig-moves</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_hdr</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Operations<br><code>/dashboards/rig-operations</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_dtl_ops</code>, <code>drilling_hdr</code>, <code>mst_drilling_operation</code>, <code>mst_drilling_rate</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Utilisation<br><code>/dashboards/rig-utilisation</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_dtl_ops</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Safety Performance<br><code>/dashboards/safety-performance</code></td>
+<td>—</td>
+<td><code>hazard_card</code>, <code>incident</code>, <code>mst_rig</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling &amp; Tripping Analysis<br><code>/drilling/drilling-tripping-analysis</code></td>
+<td>—</td>
+<td><code>drilling_dtl_ops</code>, <code>mst_drilling_operation</code>, <code>mst_drilling_section</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Drilling Daily Data<br><code>/drilling/drilling-daily-data</code></td>
+<td>—</td>
+<td><code>drilling_dtl_ops</code>, <code>mst_rig</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling Information<br><code>/drilling/drilling-information</code></td>
+<td><code>drilling_hdr</code></td>
+<td><code>mst_rig</code>, <code>project_contract_dtl</code>, <code>user_rig_mapping</code></td>
+<td><code>project_contract</code></td>
+</tr>
+<tr>
+<td>Drilling Report<br><code>/drilling/drilling-report</code></td>
+<td><code>drilling_dtl</code></td>
+<td><code>approver_mapping</code>, <code>approver_mapping_dtl</code>, <code>downtime</code>, <code>drilling_dtl_ops</code>, <code>drilling_hdr</code>, <code>mail_recipient_mapping</code>, <code>user_rig_mapping</code></td>
+<td><code>mst_drilling_operation</code>, <code>mst_drilling_section</code>, <code>project_drilling_rate</code></td>
+</tr>
+<tr>
+<td>Operations Analytics<br><code>/drilling/operations-analytics</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_dtl_ops</code>, <code>mst_drilling_operation</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Performance Dashboard<br><code>/drilling/performance-dashboard</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_hdr</code>, <code>mst_financial_year</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Asset Report<br><code>/it-asset/report</code></td>
+<td><code>mst_it_asset</code></td>
+<td><code>it_asset_holder</code></td>
+<td><code>mst_company</code>, <code>mst_company_location</code>, <code>mst_it_asset_mfg</code>, <code>mst_it_asset_model</code>, <code>mst_it_asset_type</code>, <code>mstx_vendor</code></td>
+</tr>
+<tr>
+<td>IT Accessory<br><code>/it-asset/it-accessories</code></td>
+<td><code>mst_it_accessory</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>IT Accessory Holder<br><code>/it-asset/it-accessory-holders</code></td>
+<td><code>it_accessory_holder</code></td>
+<td>—</td>
+<td><code>mst_it_accessory</code>, <code>mst_it_asset_mfg</code></td>
+</tr>
+<tr>
+<td>IT Assets<br><code>/it-asset/it-assets</code></td>
+<td><code>mst_it_asset</code></td>
+<td><code>it_asset_holder</code></td>
+<td><code>mst_company</code>, <code>mst_it_asset_mfg</code>, <code>mst_it_asset_model</code>, <code>mst_it_asset_subtype</code>, <code>mst_it_asset_type</code>, <code>mstx_vendor</code></td>
+</tr>
+<tr>
+<td>IT Assets Holder<br><code>/it-asset/it-asset-holders</code></td>
+<td><code>it_asset_holder</code></td>
+<td><code>mst_it_asset</code></td>
+<td><code>mst_company</code>, <code>mst_company_location</code>, <code>mst_department</code>, <code>mst_it_asset_subtype</code>, <code>mst_it_asset_type</code></td>
+</tr>
+<tr>
+<td>Certificate Type<br><code>/masters/cert-types</code></td>
+<td><code>mst_cert_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Certificates<br><code>/masters/certs</code></td>
+<td><code>mst_cert</code></td>
+<td>—</td>
+<td><code>mst_cert_type</code>, <code>mst_vessel_dept</code></td>
+</tr>
+<tr>
+<td>Qualification<br><code>/masters/qualifications</code></td>
+<td><code>mst_qualification</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling Operations<br><code>/masters/drilling-operations</code></td>
+<td><code>mst_drilling_operation</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling Rates<br><code>/masters/drilling-rates</code></td>
+<td><code>mst_drilling_rate</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling Sections<br><code>/masters/drilling-sections</code></td>
+<td><code>mst_drilling_section</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Drilling Work Shift<br><code>/masters/drilling-work-shifts</code></td>
+<td><code>mst_drilling_work_shift</code></td>
+<td><code>project_drilling_rate</code></td>
+<td><code>project_contract</code></td>
+</tr>
+<tr>
+<td>Employment Nature<br><code>/masters/emp-natures</code></td>
+<td><code>mst_emp_nature</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Employment Type<br><code>/masters/emp-types</code></td>
+<td><code>mst_currency</code>, <code>mst_emp_type</code></td>
+<td>—</td>
+<td><code>mst_emp_nature</code></td>
+</tr>
+<tr>
+<td>Crew Schedule Exceptions<br><code>/masters/crew-schedule-exceptions</code></td>
+<td><code>crew_schedule_exception</code></td>
+<td>—</td>
+<td><code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Rig Crew Exceptions<br><code>/masters/rig-crew-exceptions</code></td>
+<td><code>rig_crew_exception</code></td>
+<td>—</td>
+<td><code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Business Group<br><code>/masters/business-grps</code></td>
+<td><code>mst_business_grp</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Business System<br><code>/masters/business-systems</code></td>
+<td><code>mst_business_system</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Cert Institutes<br><code>/masters/cert-institutes</code></td>
+<td><code>mst_cert_institute</code></td>
+<td>—</td>
+<td><code>mst_location</code></td>
+</tr>
+<tr>
+<td>Certificate Type<br><code>/masters/buss-cert-types</code></td>
+<td><code>mst_buss_cert_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Certificates<br><code>/masters/buss-certs</code></td>
+<td><code>mst_buss_cert</code></td>
+<td>—</td>
+<td><code>mst_buss_cert_type</code></td>
+</tr>
+<tr>
+<td>Company<br><code>/masters/companies</code></td>
+<td><code>mst_company</code>, <code>mst_currency</code></td>
+<td>—</td>
+<td><code>mst_business_grp</code>, <code>mst_country</code>, <code>mst_organisational_grp</code></td>
+</tr>
+<tr>
+<td>Company Location<br><code>/masters/company-locations</code></td>
+<td><code>mst_company_loc_ownership</code>, <code>mst_company_loc_type</code>, <code>mst_company_location</code></td>
+<td>—</td>
+<td><code>mst_country</code>, <code>mst_location</code></td>
+</tr>
+<tr>
+<td>Contractors<br><code>/masters/contractors</code></td>
+<td><code>mst_contractor</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Cost Centre Types<br><code>/masters/cost-centre-types</code></td>
+<td><code>mst_cost_centre_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Cost Centres<br><code>/masters/cost-centres</code></td>
+<td><code>mst_cost_centre</code></td>
+<td>—</td>
+<td><code>mst_cost_centre_type</code>, <code>mst_location</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Email Notification Types<br><code>/masters/email-notification-types</code></td>
+<td><code>mst_email_notification_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Financial Year<br><code>/masters/financial-years</code></td>
+<td><code>mst_financial_year</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Issuing Authority<br><code>/masters/buss-cert-issue-authorities</code></td>
+<td><code>mst_buss_cert_issue_authority</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Operators<br><code>/masters/operators</code></td>
+<td><code>mst_operator</code></td>
+<td>—</td>
+<td><code>mst_country</code>, <code>mst_location</code></td>
+</tr>
+<tr>
+<td>Organisational Group<br><code>/masters/organisational-grps</code></td>
+<td><code>mst_organisational_grp</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Relation<br><code>/masters/relations</code></td>
+<td><code>mst_relation_dtl</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Subtype<br><code>/masters/rig-subtypes</code></td>
+<td><code>mst_rig_subtype</code></td>
+<td>—</td>
+<td><code>mst_rig_type</code></td>
+</tr>
+<tr>
+<td>Rig Type<br><code>/masters/rig-types</code></td>
+<td><code>mst_rig_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rigs<br><code>/masters/rigs</code></td>
+<td><code>mst_rig</code></td>
+<td>—</td>
+<td><code>mst_rig_subtype</code>, <code>mst_rig_type</code></td>
+</tr>
+<tr>
+<td>Vessel Department<br><code>/masters/vessel-depts</code></td>
+<td><code>mst_vessel_dept</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Category To Rank Mapping<br><code>/masters/fs-catg-to-rank-mapping</code></td>
+<td><code>fs_catg_to_rank_mapping</code></td>
+<td><code>cert_to_rank_mapping</code>, <code>hse_training_group_dtl</code></td>
+<td><code>mst_fs_category</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Company To Location Mapping<br><code>/masters/company-to-location-mapping</code></td>
+<td><code>company_to_location_mapping</code></td>
+<td>—</td>
+<td><code>mst_company</code>, <code>mst_company_location</code></td>
+</tr>
+<tr>
+<td>Cost Centre To Company Mapping<br><code>/masters/cost-centre-to-company-mapping</code></td>
+<td><code>cost_centre_to_company_mapping</code></td>
+<td>—</td>
+<td><code>mst_company</code>, <code>mst_cost_centre</code></td>
+</tr>
+<tr>
+<td>Rig Site Mapping<br><code>/masters/rig-site-mapping</code></td>
+<td><code>rig_site_mapping</code></td>
+<td>—</td>
+<td><code>mst_company</code>, <code>mst_fs_employee</code>, <code>mst_location</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Areas of Interest<br><code>/masters/areas-of-interest</code></td>
+<td><code>mst_area_of_interest</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Competency<br><code>/masters/competency</code></td>
+<td><code>mst_competency</code></td>
+<td>—</td>
+<td><code>mst_department</code></td>
+</tr>
+<tr>
+<td>Department<br><code>/masters/departments</code></td>
+<td><code>mst_department</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Earning / Deduction Types<br><code>/masters/ed-types</code></td>
+<td><code>mst_ed_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Earnings and Deductions<br><code>/masters/eds</code></td>
+<td><code>mst_ed</code></td>
+<td>—</td>
+<td><code>mst_ed_type</code></td>
+</tr>
+<tr>
+<td>FS Employee</td>
+<td><code>mst_fs_employee</code></td>
+<td>—</td>
+<td><code>mst_area_of_interest</code>, <code>mst_country</code>, <code>mst_country_state</code>, <code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_location</code>, <code>mst_qualification</code>, <code>mst_rank</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>FS Employee Status</td>
+<td><code>fs_emp_cur_status</code></td>
+<td>—</td>
+<td><code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_rank</code>, <code>mst_rig</code>, <code>mst_serv_subtype</code>, <code>mst_serv_type</code></td>
+</tr>
+<tr>
+<td>Fs Categories<br><code>/masters/fs-categories</code></td>
+<td><code>mst_fs_category</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Job Descriptions<br><code>/masters/job-descriptions</code></td>
+<td><code>job_description_dtl</code>, <code>job_description_hdr</code></td>
+<td>—</td>
+<td><code>mst_rank</code></td>
+</tr>
+<tr>
+<td>MITC (Terms and Conditions)<br><code>/masters/mitc</code></td>
+<td><code>mst_mitc</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Ranks<br><code>/masters/ranks</code></td>
+<td><code>mst_rank</code></td>
+<td><code>reporting_structure</code></td>
+<td><code>mst_fs_category</code>, <code>mst_vessel_dept</code></td>
+</tr>
+<tr>
+<td>Reporting Structure<br><code>/masters/reporting-structure</code></td>
+<td><code>reporting_structure</code></td>
+<td>—</td>
+<td><code>mst_fs_category</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Rig Crew Groups<br><code>/masters/crew-groups</code></td>
+<td><code>mst_crew_grp</code></td>
+<td><code>hr_crew_grp_dtl</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Travel Eligibility<br><code>/masters/travel-eligibility</code></td>
+<td><code>travel_eligibility</code></td>
+<td>—</td>
+<td><code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Category To Rig Type Mapping<br><code>/masters/fs-catg-to-rig-type-mapping</code></td>
+<td><code>fs_catg_to_rig_type_mapping</code></td>
+<td>—</td>
+<td><code>mst_fs_category</code>, <code>mst_rig_type</code></td>
+</tr>
+<tr>
+<td>Crew Change Reliever Mapping<br><code>/masters/crew-change-reliever-mapping</code></td>
+<td><code>crew_change_reliever_mapping</code></td>
+<td>—</td>
+<td><code>mst_fs_category</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Nationality To Emp Type Mapping<br><code>/masters/nationality-to-emp-type-mapping</code></td>
+<td><code>nationality_to_emp_type_mapping</code></td>
+<td>—</td>
+<td><code>mst_emp_type</code>, <code>mst_fs_category</code></td>
+</tr>
+<tr>
+<td>Rank Classification<br><code>/masters/rank-classification</code></td>
+<td><code>rank_classification</code></td>
+<td>—</td>
+<td><code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Workgroup To Indicator Type Mapping<br><code>/masters/wkgrp-indicator-type-mapping</code></td>
+<td><code>wkgrp_indicator_type_mapping</code></td>
+<td>—</td>
+<td><code>mst_indicator_type</code></td>
+</tr>
+<tr>
+<td>IT Asset Manufacturer<br><code>/masters/it-asset-mfgs</code></td>
+<td><code>mst_it_asset_mfg</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>IT Asset Model<br><code>/masters/it-asset-models</code></td>
+<td><code>mst_it_asset_model</code></td>
+<td>—</td>
+<td><code>mst_it_asset_mfg</code>, <code>mst_it_asset_subtype</code></td>
+</tr>
+<tr>
+<td>IT Asset Subtype<br><code>/masters/it-asset-subtypes</code></td>
+<td><code>mst_it_asset_subtype</code></td>
+<td>—</td>
+<td><code>mst_it_asset_type</code></td>
+</tr>
+<tr>
+<td>IT Asset Type<br><code>/masters/it-asset-types</code></td>
+<td><code>mst_it_asset_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Vendor<br><code>/masters/vendors</code></td>
+<td><code>mst_currency</code>, <code>mstx_vendor</code></td>
+<td>—</td>
+<td><code>mst_country</code>, <code>mst_vendor_type</code></td>
+</tr>
+<tr>
+<td>Vendor Type<br><code>/masters/vendor-types</code></td>
+<td><code>mst_vendor_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Incident Cause<br><code>/masters/incident-causes</code></td>
+<td><code>mst_incident_cause</code></td>
+<td><code>incident</code>, <code>incident_root_cause</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Incident Subcause<br><code>/masters/incident-subcauses</code></td>
+<td><code>mst_incident_subcause</code></td>
+<td>—</td>
+<td><code>mst_incident_cause</code></td>
+</tr>
+<tr>
+<td>Incident Type<br><code>/masters/incident-types</code></td>
+<td><code>mst_incident_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Work Location<br><code>/masters/work-locations</code></td>
+<td><code>mst_work_location</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Leaving Reason Details<br><code>/masters/leaving-reason-details</code></td>
+<td><code>mst_leaving_reason_dtl</code></td>
+<td>—</td>
+<td><code>mst_leaving_reason</code></td>
+</tr>
+<tr>
+<td>Leaving Reasons<br><code>/masters/leaving-reasons</code></td>
+<td><code>mst_leaving_reason</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Alert Details<br><code>/masters/mail-alerts</code></td>
+<td><code>mail_alert_dtl</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Alert Senders<br><code>/masters/alert-senders</code></td>
+<td><code>alert_sender_dtl</code></td>
+<td>—</td>
+<td><code>mail_alert_dtl</code></td>
+</tr>
+<tr>
+<td>Alert To Users<br><code>/masters/mail-alert-to-users</code></td>
+<td><code>mail_alert_to_user</code>, <code>mst_user</code></td>
+<td>—</td>
+<td><code>mail_alert_dtl</code></td>
+</tr>
+<tr>
+<td>Mail Recipient Mapping<br><code>/masters/mail-recipient-mappings</code></td>
+<td><code>mail_recipient_mapping</code></td>
+<td>—</td>
+<td><code>mail_alert_to_user</code>, <code>mst_approval_code</code></td>
+</tr>
+<tr>
+<td>Notification Triggers<br><code>/masters/notification-triggers</code></td>
+<td><code>notification_trigger</code></td>
+<td><code>mail_recipient_mapping</code></td>
+<td><code>mail_alert_dtl</code></td>
+</tr>
+<tr>
+<td>Rig Alert Recipients<br><code>/masters/rig-alert-recipients</code></td>
+<td><code>rig_to_email_mapping</code>, <code>mst_user</code></td>
+<td><code>mst_company</code></td>
+<td><code>mail_alert_dtl</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Project Contract<br><code>/masters/project-contract</code></td>
+<td><code>project_contract_dtl</code>, <code>project_contract</code></td>
+<td>—</td>
+<td><code>mst_location</code>, <code>mst_operator</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Project Drilling Rates<br><code>/masters/project-drilling-rates</code></td>
+<td><code>mst_currency</code>, <code>project_drilling_rate</code></td>
+<td>—</td>
+<td><code>mst_drilling_rate</code>, <code>project_contract</code></td>
+</tr>
+<tr>
+<td>Activity<br><code>/masters/activities</code></td>
+<td><code>mst_activity</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Contact Exposure Type<br><code>/masters/contact-exposure-types</code></td>
+<td><code>mst_contact_exposure_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HSE Activity<br><code>/masters/hse-activities</code></td>
+<td><code>mst_hse_activity</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HSE Consumable<br><code>/masters/hse-consumables</code></td>
+<td><code>mst_hse_consumable</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>HSE Drill<br><code>/masters/hse-drills</code></td>
+<td><code>mst_hse_drill</code></td>
+<td><code>mst_rig_type</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>HSE Manhours Party<br><code>/masters/hse-manhours-parties</code></td>
+<td><code>mst_hse_manhours_party</code></td>
+<td>—</td>
+<td><code>mst_cost_centre_type</code></td>
+</tr>
+<tr>
+<td>HSE Meeting<br><code>/masters/hse-meetings</code></td>
+<td><code>mst_hse_meeting</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Hazard Type<br><code>/masters/hazard-types</code></td>
+<td><code>mst_hazard_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Indicator Subtype<br><code>/masters/indicator-subtypes</code></td>
+<td><code>mst_indicator_subtype</code></td>
+<td>—</td>
+<td><code>mst_indicator_type</code></td>
+</tr>
+<tr>
+<td>Indicator Type<br><code>/masters/indicator-types</code></td>
+<td><code>mst_indicator_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Parts Of Body<br><code>/masters/parts-of-body</code></td>
+<td><code>mst_parts_of_body</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>QHSE Category<br><code>/masters/qhse-categories</code></td>
+<td><code>mst_qhse_category</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Operation<br><code>/masters/rig-operations</code></td>
+<td><code>mst_rig_operation</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Continent<br><code>/masters/continents</code></td>
+<td><code>mst_continent</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Country<br><code>/masters/countries</code></td>
+<td><code>mst_country</code></td>
+<td>—</td>
+<td><code>mst_continent</code></td>
+</tr>
+<tr>
+<td>Country State<br><code>/masters/country-states</code></td>
+<td><code>mst_country_state</code></td>
+<td>—</td>
+<td><code>mst_country</code></td>
+</tr>
+<tr>
+<td>Location<br><code>/masters/locations</code></td>
+<td><code>mst_location</code></td>
+<td>—</td>
+<td><code>mst_country</code>, <code>mst_country_state</code></td>
+</tr>
+<tr>
+<td>Diesel Prices<br><code>/masters/diesel-prices</code></td>
+<td><code>diesel_price</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>ILM Rate Terms<br><code>/masters/ilm-rate-terms</code></td>
+<td><code>ilm_rate_term</code></td>
+<td>—</td>
+<td><code>mst_rig</code>, <code>project_contract</code></td>
+</tr>
+<tr>
+<td>Rig Month Plans<br><code>/masters/rig-month-plans</code></td>
+<td><code>rig_month_plan</code></td>
+<td>—</td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>FS Category To Service Subtype<br><code>/masters/fs-catg-to-sstype</code></td>
+<td><code>mst_fs_catg_to_sstype</code></td>
+<td>—</td>
+<td><code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_serv_subtype</code>, <code>mst_serv_type</code></td>
+</tr>
+<tr>
+<td>Service Subtype<br><code>/masters/serv-subtypes</code></td>
+<td><code>mst_serv_subtype</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Service Type<br><code>/masters/serv-types</code></td>
+<td><code>mst_serv_type</code></td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Department To Interviewer Mapping<br><code>/masters/interviewer-mapping</code></td>
+<td><code>mst_interviewer</code>, <code>mst_user</code></td>
+<td>—</td>
+<td><code>mst_department</code></td>
+</tr>
+<tr>
+<td>Document To Sign Mapping<br><code>/masters/doc-to-sign-mapping</code></td>
+<td><code>doc_to_sign_mapping</code>, <code>mst_user</code></td>
+<td><code>mst_signable_doc</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Signable Documents<br><code>/masters/signable-docs</code></td>
+<td><code>mst_signable_doc</code></td>
+<td><code>doc_to_sign_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>User Category Mapping<br><code>/masters/user-category-mapping</code></td>
+<td><code>user_fs_catg_mapping</code>, <code>mst_user</code></td>
+<td>—</td>
+<td><code>mst_fs_category</code></td>
+</tr>
+<tr>
+<td>User Rig Mapping<br><code>/masters/user-rig-mapping</code></td>
+<td><code>user_rig_mapping</code>, <code>mst_user</code></td>
+<td>—</td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Activity Closure Analysis<br><code>/qhse/activity-closure-analysis</code></td>
+<td>—</td>
+<td><code>activity_monitor</code>, <code>mst_financial_year</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Activity Monitor<br><code>/qhse/activity-monitor</code></td>
+<td>—</td>
+<td><code>activity_monitor</code>, <code>mst_activity</code>, <code>mst_rig</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Corrective Actions Reporting<br><code>/qhse/corrective-actions</code></td>
+<td><code>other_qhse_action</code></td>
+<td>—</td>
+<td><code>mst_qhse_category</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>HSE - Lagging Indicators<br><code>/qhse/lagging-indicators</code></td>
+<td><code>lagging_indicators_hdr</code></td>
+<td><code>company_name_change</code>, <code>cost_centre_to_company_mapping</code>, <code>lagging_indicators_dtl</code>, <code>mst_company</code>, <code>mst_cost_centre</code>, <code>mst_indicator_subtype</code>, <code>wkgrp_indicator_type_mapping</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>HSE - Leading Indicators<br><code>/qhse/leading-indicators</code></td>
+<td><code>leading_indicators_hdr</code></td>
+<td><code>company_name_change</code>, <code>cost_centre_to_company_mapping</code>, <code>leading_indicators_dtl</code>, <code>mst_company</code>, <code>mst_cost_centre</code>, <code>mst_indicator_subtype</code>, <code>wkgrp_indicator_type_mapping</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>HSE Drill Report<br><code>/qhse/hse-drill-report</code></td>
+<td>—</td>
+<td><code>hse_weekly_drill_dtl</code>, <code>incident</code>, <code>mst_hse_drill</code>, <code>mst_rig</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>HSE Drills / Exercises<br><code>/qhse/hse-drill-record</code></td>
+<td><code>hse_drill_record_hdr</code></td>
+<td><code>hse_drill_record_corrective_action</code>, <code>hse_drill_record_event</code>, <code>hse_drill_record_improvement</code>, <code>hse_drill_record_observation</code>, <code>hse_drill_record_photo_upload</code>, <code>mst_hse_drill</code>, <code>mst_rig</code></td>
+<td><code>mst_fs_employee</code></td>
+</tr>
+<tr>
+<td>HSE Weekly Drill<br><code>/qhse/hse-weekly-drill</code></td>
+<td><code>hse_weekly_drill_dtl</code>, <code>hse_weekly_drill_hdr</code></td>
+<td><code>mst_hse_drill</code>, <code>mst_rig</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Hazard ID Card<br><code>/qhse/hazard-id-card</code></td>
+<td><code>hazard_card</code></td>
+<td><code>fs_catg_to_rig_type_mapping</code>, <code>incident</code>, <code>mst_fs_category</code>, <code>mst_rank</code>, <code>mst_rig</code>, <code>mst_vessel_dept</code>, <code>project_contract_dtl</code></td>
+<td><code>mst_fs_employee</code>, <code>mst_hazard_type</code>, <code>mst_work_location</code></td>
+</tr>
+<tr>
+<td>Incident Actions<br><code>/qhse/incident-actions</code></td>
+<td><code>incident_action</code></td>
+<td><code>incident</code>, <code>incident_photo</code>, <code>incident_root_cause</code>, <code>mail_alert_to_user</code>, <code>mail_recipient_mapping</code>, <code>mst_contact_exposure_type</code>, <code>mst_financial_year</code>, <code>mst_incident_cause</code>, <code>mst_incident_subcause</code>, <code>mst_rig</code>, <code>mst_rig_operation</code>, <code>mst_work_location</code>, <code>notification_trigger</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Incident Details<br><code>/qhse/incident-details</code></td>
+<td><code>mst_currency</code>, <code>incident</code></td>
+<td><code>incident_photo</code>, <code>mail_alert_to_user</code>, <code>mail_recipient_mapping</code>, <code>mst_contact_exposure_type</code>, <code>mst_financial_year</code>, <code>mst_rig</code>, <code>mst_rig_operation</code>, <code>mst_work_location</code>, <code>notification_trigger</code></td>
+<td><code>mst_contractor</code>, <code>mst_country</code>, <code>mst_fs_employee</code>, <code>mst_incident_cause</code>, <code>mst_incident_type</code>, <code>mst_operator</code>, <code>mst_parts_of_body</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Incident Register<br><code>/qhse/incident-register</code></td>
+<td><code>incident</code></td>
+<td><code>fs_catg_to_rig_type_mapping</code>, <code>incident_photo</code>, <code>mst_contact_exposure_type</code>, <code>mst_fs_category</code>, <code>mst_incident_type</code>, <code>mst_rig</code>, <code>mst_rig_operation</code>, <code>mst_work_location</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Incident Root Cause<br><code>/qhse/incident-root-cause</code></td>
+<td><code>incident_root_cause</code></td>
+<td><code>incident</code>, <code>incident_photo</code>, <code>mail_alert_to_user</code>, <code>mail_recipient_mapping</code>, <code>mst_contact_exposure_type</code>, <code>mst_financial_year</code>, <code>mst_incident_cause</code>, <code>mst_incident_subcause</code>, <code>mst_rig</code>, <code>mst_rig_operation</code>, <code>mst_work_location</code>, <code>notification_trigger</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>MIS Monthly HSE Return<br><code>/qhse/mis-hse-return</code></td>
+<td>—</td>
+<td><code>mis_monthly_hse_returns_hdr</code>, <code>mst_cost_centre</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Monthly HSE Review<br><code>/qhse/mis-hse-review</code></td>
+<td>—</td>
+<td><code>fs_catg_to_rig_type_mapping</code>, <code>hazard_card</code>, <code>incident</code>, <code>mis_monthly_hse_activities</code>, <code>mis_monthly_hse_environment</code>, <code>mis_monthly_hse_manhours</code>, <code>mis_monthly_hse_meetings</code>, <code>mis_monthly_hse_returns_hdr</code>, <code>mst_fs_category</code>, <code>mst_hse_activity</code>, <code>mst_hse_consumable</code>, <code>mst_incident_type</code>, <code>mst_rig</code>, <code>project_contract</code>, <code>project_contract_dtl</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Certificate Schedule<br><code>/qhse/rig-certificate-schedule</code></td>
+<td><code>rig_cert_schedule</code></td>
+<td><code>mst_interviewer</code>, <code>rig_cert</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Certificates<br><code>/qhse/rig-certificates</code></td>
+<td><code>rig_cert</code></td>
+<td><code>mst_interviewer</code></td>
+<td><code>mst_buss_cert</code>, <code>mst_buss_cert_issue_authority</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Training Certificate to Rank Mapping<br><code>/qhse/cert-to-rank-mapping</code></td>
+<td>—</td>
+<td><code>cert_to_rank_mapping</code>, <code>fs_catg_to_rank_mapping</code>, <code>hse_training_group_dtl</code>, <code>hse_training_group_hdr</code>, <code>mst_cert</code>, <code>mst_fs_category</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Training Group<br><code>/qhse/training-group</code></td>
+<td><code>hse_training_group_dtl</code>, <code>hse_training_group_hdr</code></td>
+<td><code>fs_catg_to_rank_mapping</code>, <code>mst_fs_category</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Training Log<br><code>/qhse/training-log</code></td>
+<td><code>hse_training_log_dtl</code>, <code>hse_training_log_hdr</code></td>
+<td><code>cert_to_rank_mapping</code>, <code>company_name_change</code>, <code>cost_centre_to_company_mapping</code>, <code>fs_catg_to_rank_mapping</code>, <code>fs_emp_cur_status</code>, <code>hse_training_org_dtl</code>, <code>hse_training_org_hdr</code>, <code>mst_cert</code>, <code>mst_company</code>, <code>mst_cost_centre</code>, <code>mst_fs_category</code>, <code>user_fs_catg_mapping</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Training Org<br><code>/qhse/training-org</code></td>
+<td><code>hse_training_org_dtl</code>, <code>hse_training_org_hdr</code></td>
+<td>—</td>
+<td><code>mst_location</code></td>
+</tr>
+<tr>
+<td>Training Report<br><code>/qhse/training-report</code></td>
+<td>—</td>
+<td>—</td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Hazard Cards<br><code>/reports/hazard-cards</code></td>
+<td><code>hazard_card</code></td>
+<td>—</td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Incidents<br><code>/reports/incidents</code></td>
+<td><code>incident</code></td>
+<td>—</td>
+<td><code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Rig Performance Masters<br><code>/reports/rig-performance-masters</code></td>
+<td>—</td>
+<td><code>drilling_dtl</code>, <code>drilling_dtl_ops</code>, <code>drilling_hdr</code>, <code>ilm_rate_term</code>, <code>mst_drilling_rate</code>, <code>mst_rig</code>, <code>project_contract</code>, <code>project_contract_dtl</code>, <code>project_drilling_rate</code>, <code>rig_month_plan</code>, <code>rig_planned_move</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Rig Performance Report<br><code>/reports/rig-performance</code></td>
+<td>—</td>
+<td><code>diesel_price</code>, <code>drilling_dtl</code>, <code>drilling_dtl_ops</code>, <code>drilling_hdr</code>, <code>mst_drilling_rate</code>, <code>mst_rig</code>, <code>project_contract_dtl</code>, <code>project_drilling_rate</code>, <code>rig_month_plan</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Applicants<br><code>/rig-personnel/applicants</code></td>
+<td><code>hr_fs_new_appl_dtl</code></td>
+<td><code>hr_ctrl_ntbr_fs</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>user_fs_catg_mapping</code></td>
+<td><code>mst_area_of_interest</code>, <code>mst_country</code>, <code>mst_country_state</code>, <code>mst_emp_type</code>, <code>mst_location</code>, <code>mst_qualification</code>, <code>mst_rank</code></td>
+</tr>
+<tr>
+<td>Candidate Competencies Details<br><code>/rig-personnel/candidate-evaluations</code></td>
+<td><code>hr_candidate_interview_hdr</code></td>
+<td><code>hr_candidate_interview_competency</code>, <code>mst_competency</code>, <code>mst_department</code>, <code>mst_interviewer</code></td>
+<td><code>mst_rank</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Candidate Interview Details<br><code>/rig-personnel/candidate-interviews</code></td>
+<td><code>hr_candidate_interview_hdr</code>, <code>hr_candidate_invite</code></td>
+<td><code>hr_candidate_experience_dtl</code>, <code>hr_candidate_interview_competency</code>, <code>hr_candidate_training_dtl</code></td>
+<td><code>mst_rank</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>Client Manpower Approval<br><code>/rig-personnel/manpower-approval</code></td>
+<td><code>hr_manpower_approval</code></td>
+<td><code>mst_fs_employee</code>, <code>project_contract</code>, <code>project_contract_dtl</code>, <code>user_fs_catg_mapping</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Crew Group Mapping<br><code>/rig-personnel/crew-mapping</code></td>
+<td>—</td>
+<td><code>hr_crew_grp_dtl</code>, <code>mst_crew_grp</code>, <code>mst_fs_employee</code>, <code>mst_rig</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Crew Group Rotation<br><code>/rig-personnel/crew-rotation</code></td>
+<td><code>hr_crew_grp_rotation</code></td>
+<td><code>hr_service_details</code>, <code>mst_crew_grp</code>, <code>mst_rig</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Crew Roster<br><code>/rig-personnel/crew-roster</code></td>
+<td>—</td>
+<td><code>hr_crew_grp_dtl</code>, <code>hr_crew_grp_rotation</code>, <code>mst_crew_grp</code>, <code>mst_rig</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Crew Shift Schedule<br><code>/rig-personnel/crew-shift-schedule</code></td>
+<td>—</td>
+<td><code>hr_crew_grp_dtl</code>, <code>hr_crew_grp_rotation</code>, <code>hr_key_personnel_schedule</code>, <code>hr_service_details</code>, <code>mst_crew_grp</code>, <code>mst_fs_employee</code>, <code>mst_rig</code>, <code>user_fs_catg_mapping</code>, <code>user_rig_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Email Notification Letter<br><code>/rig-personnel/email-notification-letters</code></td>
+<td><code>hr_email_notification_letter</code></td>
+<td><code>company_name_change</code>, <code>cost_centre_to_company_mapping</code>, <code>mst_company</code>, <code>mst_cost_centre</code>, <code>mst_fs_employee</code>, <code>user_fs_catg_mapping</code></td>
+<td><code>mst_email_notification_type</code></td>
+</tr>
+<tr>
+<td>FS Certificates<br><code>/rig-personnel/fs-certificates</code></td>
+<td><code>hr_fs_certificates</code></td>
+<td><code>mst_cert_institute</code>, <code>user_fs_catg_mapping</code></td>
+<td><code>mst_cert</code>, <code>mst_fs_employee</code>, <code>mst_location</code></td>
+</tr>
+<tr>
+<td>FS Employee<br><code>/rig-personnel/fs-employee</code></td>
+<td>—</td>
+<td>—</td>
+<td><code>mst_area_of_interest</code>, <code>mst_country</code>, <code>mst_country_state</code>, <code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_location</code>, <code>mst_qualification</code>, <code>mst_rank</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>FS Employee Qualifications<br><code>/rig-personnel/fs-qualifications</code></td>
+<td><code>hr_fs_qualification</code></td>
+<td><code>user_fs_catg_mapping</code></td>
+<td><code>mst_fs_employee</code>, <code>mst_location</code>, <code>mst_qualification</code></td>
+</tr>
+<tr>
+<td>FS Employee Status<br><code>/rig-personnel/fs-employee-status</code></td>
+<td>—</td>
+<td>—</td>
+<td><code>fs_emp_cur_status</code>, <code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_rank</code>, <code>mst_rig</code>, <code>mst_serv_subtype</code>, <code>mst_serv_type</code></td>
+</tr>
+<tr>
+<td>FS Previous Rig Experience<br><code>/rig-personnel/fs-prv-rig-exp</code></td>
+<td><code>hr_fs_prv_rig_ex</code></td>
+<td><code>user_fs_catg_mapping</code></td>
+<td><code>mst_fs_employee</code>, <code>mst_rank</code>, <code>mst_rig</code></td>
+</tr>
+<tr>
+<td>FS Relation Details<br><code>/rig-personnel/fs-relations</code></td>
+<td><code>hr_fs_relation_dtl</code></td>
+<td><code>user_fs_catg_mapping</code></td>
+<td><code>mst_country</code>, <code>mst_fs_employee</code>, <code>mst_location</code>, <code>mst_relation_dtl</code></td>
+</tr>
+<tr>
+<td>FS Visa Details<br><code>/rig-personnel/fs-visas</code></td>
+<td><code>hr_fs_visa</code></td>
+<td><code>user_fs_catg_mapping</code></td>
+<td><code>mst_country</code>, <code>mst_fs_employee</code>, <code>mst_location</code></td>
+</tr>
+<tr>
+<td>Key Personnel Schedule<br><code>/rig-personnel/key-personnel</code></td>
+<td>—</td>
+<td><code>hr_crew_grp_dtl</code>, <code>hr_key_personnel_schedule</code>, <code>mst_fs_employee</code>, <code>mst_rig</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Make Employee<br><code>/rig-personnel/employees</code></td>
+<td><code>hr_fs_new_appl_dtl</code></td>
+<td><code>fs_emp_cur_status</code>, <code>hr_crew_grp_dtl</code>, <code>hr_crew_grp_rotation</code>, <code>hr_ctrl_ntbr_fs</code>, <code>hr_fs_basic_dtl</code>, <code>hr_fs_certificates</code>, <code>hr_fs_emp_to_cc_mapping</code>, <code>hr_fs_official_info</code>, <code>hr_fs_other_dtl</code>, <code>hr_fs_pp_cdc_scan</code>, <code>hr_fs_prv_rig_ex</code>, <code>hr_fs_qualification</code>, <code>hr_manpower_approval</code>, <code>hr_mst_fs_emp_ed_value</code>, <code>hr_service_details</code>, <code>mst_cost_centre</code>, <code>mst_crew_grp</code>, <code>mst_emp_type</code>, <code>mst_fs_category</code>, <code>mst_fs_employee</code>, <code>mst_location</code>, <code>mst_qualification</code>, <code>mst_rank</code>, <code>mst_rig</code>, <code>project_contract_dtl</code>, <code>user_fs_catg_mapping</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Offer Letter<br><code>/rig-personnel/offer-letters</code></td>
+<td><code>hr_fs_offer_letter</code>, <code>mst_user</code></td>
+<td><code>approver_mapping</code>, <code>approver_mapping_dtl</code>, <code>hr_fs_new_appl_dtl</code>, <code>hr_fs_offer_letter_acceptance</code>, <code>hr_fs_offer_letter_component</code>, <code>mst_ed</code>, <code>mst_mitc</code>, <code>rig_site_mapping</code>, <code>user_fs_catg_mapping</code></td>
+<td><code>mst_company</code>, <code>mst_rank</code>, <code>mst_rig</code>, <code>travel_eligibility</code></td>
+</tr>
+<tr>
+<td>Print Offer Letter<br><code>/rig-personnel/print-offer-letters</code></td>
+<td><code>hr_fs_offer_letter</code></td>
+<td><code>doc_to_sign_mapping</code>, <code>hr_fs_offer_letter_acceptance</code>, <code>hr_fs_offer_letter_component</code>, <code>mst_ed</code>, <code>mst_mitc</code>, <code>user_fs_catg_mapping</code></td>
+<td><code>mst_rig</code></td>
+</tr>
+</tbody>
+</table>
+<h4 id="table-to-pages">Table to pages</h4>
+<p>The reverse view: for a table, the pages that save to it, the pages whose code also touches it, and the pages that read it for dropdowns.</p>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 24%" />
+<col style="width: 36%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr>
+<th>Table</th>
+<th>Saved by</th>
+<th>Also touched by</th>
+<th>Read for dropdowns by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>activity_monitor</code></td>
+<td>—</td>
+<td>Compliance Radar; Activity Closure Analysis; Activity Monitor</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>alert_sender_dtl</code></td>
+<td>Alert Senders</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>approver_mapping</code></td>
+<td>Approver Mapping</td>
+<td>Drilling Report; Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>approver_mapping_dtl</code></td>
+<td>—</td>
+<td>Approver Mapping; Drilling Report; Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>banner_asset</code></td>
+<td>—</td>
+<td>Banner Events</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>banner_event</code></td>
+<td>Banner Events</td>
+<td>Customise Sero</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>birthday_person</code></td>
+<td>Birthday Mailer</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>birthday_template</code></td>
+<td>—</td>
+<td>Birthday Mailer</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>cert_to_rank_mapping</code></td>
+<td>—</td>
+<td>Category To Rank Mapping; Training Certificate to Rank Mapping; Training Log</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>company_name_change</code></td>
+<td>—</td>
+<td>HSE - Lagging Indicators; HSE - Leading Indicators; Training Log; Email Notification Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>company_to_location_mapping</code></td>
+<td>Company To Location Mapping</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>cost_centre_to_company_mapping</code></td>
+<td>Cost Centre To Company Mapping</td>
+<td>HSE - Lagging Indicators; HSE - Leading Indicators; Training Log; Email Notification Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>crew_change_reliever_mapping</code></td>
+<td>Crew Change Reliever Mapping</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>crew_schedule_exception</code></td>
+<td>Crew Schedule Exceptions</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>diesel_price</code></td>
+<td>Diesel Prices</td>
+<td>Rig Performance Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>doc_to_sign_mapping</code></td>
+<td>Document To Sign Mapping</td>
+<td>Signable Documents; Print Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>downtime</code></td>
+<td>Planned Downtime</td>
+<td>Scheduled Mails; Drilling Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>drilling_dtl</code></td>
+<td>Drilling Report</td>
+<td>Drilling Performance; Fleet Operating Picture; Fuel and Water; Rig Moves; Rig Operations; Rig Utilisation; Operations Analytics; Performance Dashboard; Rig Performance Masters; Rig Performance Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>drilling_dtl_ops</code></td>
+<td>—</td>
+<td>Approver Mapping; Contract Exposure; Drilling Performance; NPT Analysis; Rig Operations; Rig Utilisation; Drilling &amp; Tripping Analysis; Drilling Daily Data; Drilling Report; Operations Analytics; Rig Performance Masters; Rig Performance Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>drilling_hdr</code></td>
+<td>Drilling Information</td>
+<td>Fleet Operating Picture; Rig Moves; Rig Operations; Drilling Report; Performance Dashboard; Rig Performance Masters; Rig Performance Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>fs_catg_to_rank_mapping</code></td>
+<td>Category To Rank Mapping</td>
+<td>Employee Dashboard; Training Certificate to Rank Mapping; Training Group; Training Log</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>fs_catg_to_rig_type_mapping</code></td>
+<td>Category To Rig Type Mapping</td>
+<td>Hazard ID Card; Incident Register; Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>fs_emp_cur_status</code></td>
+<td>FS Employee Status</td>
+<td>Training Log; Make Employee</td>
+<td>FS Employee Status</td>
+</tr>
+<tr>
+<td><code>hazard_card</code></td>
+<td>Hazard ID Card; Hazard Cards</td>
+<td>Safety Performance; Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>holiday_event</code></td>
+<td>—</td>
+<td>Holiday Mailer</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_candidate_experience_dtl</code></td>
+<td>—</td>
+<td>Candidate Interview Details</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_candidate_interview_competency</code></td>
+<td>—</td>
+<td>Candidate Competencies Details; Candidate Interview Details</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_candidate_interview_hdr</code></td>
+<td>Candidate Competencies Details; Candidate Interview Details</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_candidate_invite</code></td>
+<td>Candidate Interview Details</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_candidate_training_dtl</code></td>
+<td>—</td>
+<td>Candidate Interview Details</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_crew_grp_dtl</code></td>
+<td>—</td>
+<td>Rig Crew Groups; Crew Group Mapping; Crew Roster; Crew Shift Schedule; Key Personnel Schedule; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_crew_grp_rotation</code></td>
+<td>Crew Group Rotation</td>
+<td>Crew Roster; Crew Shift Schedule; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_ctrl_ntbr_fs</code></td>
+<td>—</td>
+<td>Applicants; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_email_notification_letter</code></td>
+<td>Email Notification Letter</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_basic_dtl</code></td>
+<td>—</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_certificates</code></td>
+<td>FS Certificates</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_emp_exit_dtl</code></td>
+<td>—</td>
+<td>Employee Dashboard</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_emp_to_cc_mapping</code></td>
+<td>—</td>
+<td>Employee Dashboard; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_new_appl_dtl</code></td>
+<td>Applicants; Make Employee</td>
+<td>Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_offer_letter</code></td>
+<td>Offer Letter; Print Offer Letter</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_offer_letter_acceptance</code></td>
+<td>—</td>
+<td>Offer Letter; Print Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_offer_letter_component</code></td>
+<td>—</td>
+<td>Offer Letter; Print Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_official_info</code></td>
+<td>—</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_other_dtl</code></td>
+<td>—</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_pp_cdc_scan</code></td>
+<td>—</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_prv_rig_ex</code></td>
+<td>FS Previous Rig Experience</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_qualification</code></td>
+<td>FS Employee Qualifications</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_relation_dtl</code></td>
+<td>FS Relation Details</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_fs_visa</code></td>
+<td>FS Visa Details</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_key_personnel_schedule</code></td>
+<td>—</td>
+<td>Crew Shift Schedule; Key Personnel Schedule</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_manpower_approval</code></td>
+<td>Client Manpower Approval</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_mst_fs_emp_ed_value</code></td>
+<td>—</td>
+<td>Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hr_service_details</code></td>
+<td>—</td>
+<td>Crew Group Rotation; Crew Shift Schedule; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_drill_record_corrective_action</code></td>
+<td>—</td>
+<td>HSE Drills / Exercises</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_drill_record_event</code></td>
+<td>—</td>
+<td>HSE Drills / Exercises</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_drill_record_hdr</code></td>
+<td>HSE Drills / Exercises</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_drill_record_improvement</code></td>
+<td>—</td>
+<td>HSE Drills / Exercises</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_drill_record_observation</code></td>
+<td>—</td>
+<td>HSE Drills / Exercises</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_drill_record_photo_upload</code></td>
+<td>—</td>
+<td>HSE Drills / Exercises</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_training_group_dtl</code></td>
+<td>Training Group</td>
+<td>Category To Rank Mapping; Training Certificate to Rank Mapping</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_training_group_hdr</code></td>
+<td>Training Group</td>
+<td>Training Certificate to Rank Mapping</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_training_log_dtl</code></td>
+<td>Training Log</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_training_log_hdr</code></td>
+<td>Training Log</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_training_org_dtl</code></td>
+<td>Training Org</td>
+<td>Training Log</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_training_org_hdr</code></td>
+<td>Training Org</td>
+<td>Training Log</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_weekly_drill_dtl</code></td>
+<td>HSE Weekly Drill</td>
+<td>HSE Drill Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>hse_weekly_drill_hdr</code></td>
+<td>HSE Weekly Drill</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>ilm_rate_term</code></td>
+<td>ILM Rate Terms</td>
+<td>Rig Performance Masters</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>incident</code></td>
+<td>Incident Details; Incident Register; Incidents</td>
+<td>Compliance Radar; Incident Dashboard; Safety Performance; Incident Cause; HSE Drill Report; Hazard ID Card; Incident Actions; Incident Root Cause; Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>incident_action</code></td>
+<td>Incident Actions</td>
+<td>Compliance Radar; Incident Dashboard</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>incident_photo</code></td>
+<td>—</td>
+<td>Incident Actions; Incident Details; Incident Register; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>incident_root_cause</code></td>
+<td>Incident Root Cause</td>
+<td>Incident Dashboard; Incident Cause; Incident Actions</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>it_accessory_holder</code></td>
+<td>IT Accessory Holder</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>it_asset_holder</code></td>
+<td>IT Assets Holder</td>
+<td>Asset Report; IT Assets</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>job_description_dtl</code></td>
+<td>Job Descriptions</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>job_description_hdr</code></td>
+<td>Job Descriptions</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>lagging_indicators_dtl</code></td>
+<td>—</td>
+<td>HSE - Lagging Indicators</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>lagging_indicators_hdr</code></td>
+<td>HSE - Lagging Indicators</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>leading_indicators_dtl</code></td>
+<td>—</td>
+<td>HSE - Leading Indicators</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>leading_indicators_hdr</code></td>
+<td>HSE - Leading Indicators</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mail_alert_dtl</code></td>
+<td>Alert Details</td>
+<td>Report Mails; Scheduled Mails</td>
+<td>Alert Senders; Alert To Users; Notification Triggers; Rig Alert Recipients</td>
+</tr>
+<tr>
+<td><code>mail_alert_to_user</code></td>
+<td>Alert To Users</td>
+<td>Birthday Mailer; Holiday Mailer; Report Mails; User Management; Incident Actions; Incident Details; Incident Root Cause</td>
+<td>Mail Recipient Mapping</td>
+</tr>
+<tr>
+<td><code>mail_recipient_mapping</code></td>
+<td>Mail Recipient Mapping</td>
+<td>Drilling Report; Notification Triggers; Incident Actions; Incident Details; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mail_redirect_setting</code></td>
+<td>—</td>
+<td>Mail Controls</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mail_summary_setting</code></td>
+<td>—</td>
+<td>Mail Controls</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mis_monthly_hse_activities</code></td>
+<td>—</td>
+<td>Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mis_monthly_hse_environment</code></td>
+<td>—</td>
+<td>Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mis_monthly_hse_manhours</code></td>
+<td>—</td>
+<td>Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mis_monthly_hse_meetings</code></td>
+<td>—</td>
+<td>Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mis_monthly_hse_returns_hdr</code></td>
+<td>—</td>
+<td>MIS Monthly HSE Return; Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_activity</code></td>
+<td>Activity</td>
+<td>Activity Monitor</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_approval_code</code></td>
+<td>Approval Code</td>
+<td>—</td>
+<td>Approver Mapping; Mail Recipient Mapping</td>
+</tr>
+<tr>
+<td><code>mst_area_of_interest</code></td>
+<td>Areas of Interest</td>
+<td>—</td>
+<td>FS Employee; Applicants; FS Employee</td>
+</tr>
+<tr>
+<td><code>mst_business_grp</code></td>
+<td>Business Group</td>
+<td>—</td>
+<td>Company</td>
+</tr>
+<tr>
+<td><code>mst_business_system</code></td>
+<td>Business System</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_buss_cert</code></td>
+<td>Certificates</td>
+<td>—</td>
+<td>Rig Certificates</td>
+</tr>
+<tr>
+<td><code>mst_buss_cert_issue_authority</code></td>
+<td>Issuing Authority</td>
+<td>—</td>
+<td>Rig Certificates</td>
+</tr>
+<tr>
+<td><code>mst_buss_cert_type</code></td>
+<td>Certificate Type</td>
+<td>—</td>
+<td>Certificates</td>
+</tr>
+<tr>
+<td><code>mst_cert</code></td>
+<td>Certificates</td>
+<td>Training Certificate to Rank Mapping; Training Log</td>
+<td>FS Certificates</td>
+</tr>
+<tr>
+<td><code>mst_cert_institute</code></td>
+<td>Cert Institutes</td>
+<td>FS Certificates</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_cert_type</code></td>
+<td>Certificate Type</td>
+<td>—</td>
+<td>Certificates</td>
+</tr>
+<tr>
+<td><code>mst_company</code></td>
+<td>Company</td>
+<td>User Management; Rig Alert Recipients; HSE - Lagging Indicators; HSE - Leading Indicators; Training Log; Email Notification Letter</td>
+<td>Asset Report; IT Assets; IT Assets Holder; Company To Location Mapping; Cost Centre To Company Mapping; Rig Site Mapping; Offer Letter</td>
+</tr>
+<tr>
+<td><code>mst_company_loc_ownership</code></td>
+<td>Company Location</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_company_loc_type</code></td>
+<td>Company Location</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_company_location</code></td>
+<td>Company Location</td>
+<td>—</td>
+<td>Asset Report; IT Assets Holder; Company To Location Mapping</td>
+</tr>
+<tr>
+<td><code>mst_competency</code></td>
+<td>Competency</td>
+<td>Candidate Competencies Details</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_contact_exposure_type</code></td>
+<td>Contact Exposure Type</td>
+<td>Incident Dashboard; Incident Actions; Incident Details; Incident Register; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_continent</code></td>
+<td>Continent</td>
+<td>—</td>
+<td>Country</td>
+</tr>
+<tr>
+<td><code>mst_contractor</code></td>
+<td>Contractors</td>
+<td>—</td>
+<td>Incident Details</td>
+</tr>
+<tr>
+<td><code>mst_cost_centre</code></td>
+<td>Cost Centres</td>
+<td>HSE - Lagging Indicators; HSE - Leading Indicators; MIS Monthly HSE Return; Training Log; Email Notification Letter; Make Employee</td>
+<td>Cost Centre To Company Mapping</td>
+</tr>
+<tr>
+<td><code>mst_cost_centre_type</code></td>
+<td>Cost Centre Types</td>
+<td>—</td>
+<td>Cost Centres; HSE Manhours Party</td>
+</tr>
+<tr>
+<td><code>mst_country</code></td>
+<td>Country</td>
+<td>—</td>
+<td>Company; Company Location; Operators; FS Employee; Vendor; Country State; Location; Incident Details; Applicants; FS Employee; FS Relation Details; FS Visa Details</td>
+</tr>
+<tr>
+<td><code>mst_country_state</code></td>
+<td>Country State</td>
+<td>—</td>
+<td>FS Employee; Location; Applicants; FS Employee</td>
+</tr>
+<tr>
+<td><code>mst_crew_grp</code></td>
+<td>Rig Crew Groups</td>
+<td>Crew Group Mapping; Crew Group Rotation; Crew Roster; Crew Shift Schedule; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_currency</code></td>
+<td>Employment Type; Company; Vendor; Project Drilling Rates; Incident Details</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_department</code></td>
+<td>Department</td>
+<td>Candidate Competencies Details</td>
+<td>Approver Mapping; IT Assets Holder; Competency; Department To Interviewer Mapping</td>
+</tr>
+<tr>
+<td><code>mst_drilling_operation</code></td>
+<td>Drilling Operations</td>
+<td>Drilling Performance; Rig Operations; Drilling &amp; Tripping Analysis; Operations Analytics</td>
+<td>Drilling Report</td>
+</tr>
+<tr>
+<td><code>mst_drilling_rate</code></td>
+<td>Drilling Rates</td>
+<td>Rig Operations; Rig Performance Masters; Rig Performance Report</td>
+<td>Project Drilling Rates</td>
+</tr>
+<tr>
+<td><code>mst_drilling_section</code></td>
+<td>Drilling Sections</td>
+<td>Drilling &amp; Tripping Analysis</td>
+<td>Drilling Report</td>
+</tr>
+<tr>
+<td><code>mst_drilling_work_shift</code></td>
+<td>Drilling Work Shift</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_ed</code></td>
+<td>Earnings and Deductions</td>
+<td>Offer Letter; Print Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_ed_type</code></td>
+<td>Earning / Deduction Types</td>
+<td>—</td>
+<td>Earnings and Deductions</td>
+</tr>
+<tr>
+<td><code>mst_email_notification_type</code></td>
+<td>Email Notification Types</td>
+<td>—</td>
+<td>Email Notification Letter</td>
+</tr>
+<tr>
+<td><code>mst_emp_nature</code></td>
+<td>Employment Nature</td>
+<td>—</td>
+<td>Employment Type</td>
+</tr>
+<tr>
+<td><code>mst_emp_type</code></td>
+<td>Employment Type</td>
+<td>Make Employee</td>
+<td>Crew Schedule Exceptions; Rig Crew Exceptions; FS Employee; FS Employee Status; Nationality To Emp Type Mapping; FS Category To Service Subtype; Applicants; FS Employee; FS Employee Status</td>
+</tr>
+<tr>
+<td><code>mst_financial_year</code></td>
+<td>Financial Year</td>
+<td>Employee Dashboard; Incident Dashboard; Performance Dashboard; Activity Closure Analysis; Incident Actions; Incident Details; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_fs_category</code></td>
+<td>Fs Categories</td>
+<td>Employee Dashboard; Hazard ID Card; Incident Register; Monthly HSE Review; Training Certificate to Rank Mapping; Training Group; Training Log; Applicants; Make Employee</td>
+<td>Crew Schedule Exceptions; Rig Crew Exceptions; Category To Rank Mapping; FS Employee; FS Employee Status; Ranks; Reporting Structure; Category To Rig Type Mapping; Crew Change Reliever Mapping; Nationality To Emp Type Mapping; FS Category To Service Subtype; User Category Mapping; FS Employee; FS Employee Status</td>
+</tr>
+<tr>
+<td><code>mst_fs_catg_to_sstype</code></td>
+<td>FS Category To Service Subtype</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_fs_employee</code></td>
+<td>FS Employee</td>
+<td>Employee Dashboard; Applicants; Client Manpower Approval; Crew Group Mapping; Crew Shift Schedule; Email Notification Letter; Key Personnel Schedule; Make Employee</td>
+<td>Crew Schedule Exceptions; Rig Crew Exceptions; Rig Site Mapping; FS Employee Status; HSE Drills / Exercises; Hazard ID Card; Incident Details; FS Certificates; FS Employee; FS Employee Qualifications; FS Employee Status; FS Previous Rig Experience; FS Relation Details; FS Visa Details</td>
+</tr>
+<tr>
+<td><code>mst_hazard_type</code></td>
+<td>Hazard Type</td>
+<td>—</td>
+<td>Hazard ID Card</td>
+</tr>
+<tr>
+<td><code>mst_hse_activity</code></td>
+<td>HSE Activity</td>
+<td>Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_hse_consumable</code></td>
+<td>HSE Consumable</td>
+<td>Monthly HSE Review</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_hse_drill</code></td>
+<td>HSE Drill</td>
+<td>HSE Drill Report; HSE Drills / Exercises; HSE Weekly Drill</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_hse_manhours_party</code></td>
+<td>HSE Manhours Party</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_hse_meeting</code></td>
+<td>HSE Meeting</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_incident_cause</code></td>
+<td>Incident Cause</td>
+<td>Incident Dashboard; Incident Actions; Incident Root Cause</td>
+<td>Incident Subcause; Incident Details</td>
+</tr>
+<tr>
+<td><code>mst_incident_subcause</code></td>
+<td>Incident Subcause</td>
+<td>Incident Actions; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_incident_type</code></td>
+<td>Incident Type</td>
+<td>Incident Dashboard; Incident Register; Monthly HSE Review</td>
+<td>Incident Details</td>
+</tr>
+<tr>
+<td><code>mst_indicator_subtype</code></td>
+<td>Indicator Subtype</td>
+<td>HSE - Lagging Indicators; HSE - Leading Indicators</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_indicator_type</code></td>
+<td>Indicator Type</td>
+<td>—</td>
+<td>Workgroup To Indicator Type Mapping; Indicator Subtype</td>
+</tr>
+<tr>
+<td><code>mst_interviewer</code></td>
+<td>Department To Interviewer Mapping</td>
+<td>Rig Certificate Schedule; Rig Certificates; Candidate Competencies Details</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_it_accessory</code></td>
+<td>IT Accessory</td>
+<td>—</td>
+<td>IT Accessory Holder</td>
+</tr>
+<tr>
+<td><code>mst_it_asset</code></td>
+<td>Asset Report; IT Assets</td>
+<td>IT Asset Overview; IT Assets Holder</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_it_asset_mfg</code></td>
+<td>IT Asset Manufacturer</td>
+<td>—</td>
+<td>Asset Report; IT Accessory Holder; IT Assets; IT Asset Model</td>
+</tr>
+<tr>
+<td><code>mst_it_asset_model</code></td>
+<td>IT Asset Model</td>
+<td>—</td>
+<td>Asset Report; IT Assets</td>
+</tr>
+<tr>
+<td><code>mst_it_asset_subtype</code></td>
+<td>IT Asset Subtype</td>
+<td>—</td>
+<td>IT Assets; IT Assets Holder; IT Asset Model</td>
+</tr>
+<tr>
+<td><code>mst_it_asset_type</code></td>
+<td>IT Asset Type</td>
+<td>IT Asset Overview</td>
+<td>Asset Report; IT Assets; IT Assets Holder; IT Asset Subtype</td>
+</tr>
+<tr>
+<td><code>mst_leaving_reason</code></td>
+<td>Leaving Reasons</td>
+<td>Employee Dashboard</td>
+<td>Leaving Reason Details</td>
+</tr>
+<tr>
+<td><code>mst_leaving_reason_dtl</code></td>
+<td>Leaving Reason Details</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_location</code></td>
+<td>Location</td>
+<td>Make Employee</td>
+<td>Cert Institutes; Company Location; Cost Centres; Operators; Rig Site Mapping; FS Employee; Project Contract; Training Org; Applicants; FS Certificates; FS Employee; FS Employee Qualifications; FS Relation Details; FS Visa Details</td>
+</tr>
+<tr>
+<td><code>mst_mitc</code></td>
+<td>MITC (Terms and Conditions)</td>
+<td>Offer Letter; Print Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_operator</code></td>
+<td>Operators</td>
+<td>—</td>
+<td>Project Contract; Incident Details</td>
+</tr>
+<tr>
+<td><code>mst_organisational_grp</code></td>
+<td>Organisational Group</td>
+<td>—</td>
+<td>Company</td>
+</tr>
+<tr>
+<td><code>mst_parts_of_body</code></td>
+<td>Parts Of Body</td>
+<td>Incident Dashboard</td>
+<td>Incident Details</td>
+</tr>
+<tr>
+<td><code>mst_qhse_category</code></td>
+<td>QHSE Category</td>
+<td>—</td>
+<td>Corrective Actions Reporting</td>
+</tr>
+<tr>
+<td><code>mst_qualification</code></td>
+<td>Qualification</td>
+<td>Make Employee</td>
+<td>FS Employee; Applicants; FS Employee; FS Employee Qualifications</td>
+</tr>
+<tr>
+<td><code>mst_rank</code></td>
+<td>Ranks</td>
+<td>Incident Dashboard; Hazard ID Card; Make Employee</td>
+<td>Crew Schedule Exceptions; Rig Crew Exceptions; Category To Rank Mapping; FS Employee; FS Employee Status; Job Descriptions; Reporting Structure; Travel Eligibility; Crew Change Reliever Mapping; Rank Classification; Incident Details; Applicants; Candidate Competencies Details; Candidate Interview Details; FS Employee; FS Employee Status; FS Previous Rig Experience; Offer Letter</td>
+</tr>
+<tr>
+<td><code>mst_relation_dtl</code></td>
+<td>Relation</td>
+<td>—</td>
+<td>FS Relation Details</td>
+</tr>
+<tr>
+<td><code>mst_rig</code></td>
+<td>Rigs</td>
+<td>Notice Board; Compliance Radar; Contract Exposure; Drilling Performance; Fleet Operating Picture; Fuel and Water; Incident Dashboard; NPT Analysis; Rig Moves; Rig Operations; Rig Utilisation; Safety Performance; Drilling Daily Data; Drilling Information; Activity Monitor; HSE Drill Report; HSE Drills / Exercises; HSE Weekly Drill; Hazard ID Card; Incident Actions; Incident Details; Incident Register; Incident Root Cause; Monthly HSE Review; Rig Performance Masters; Rig Performance Report; Crew Group Mapping; Crew Group Rotation; Crew Roster; Crew Shift Schedule; Key Personnel Schedule; Make Employee</td>
+<td>Approver Mapping; Drilling &amp; Tripping Analysis; Operations Analytics; Performance Dashboard; Cost Centres; Rig Site Mapping; FS Employee; FS Employee Status; Rig Crew Groups; Rig Alert Recipients; Project Contract; ILM Rate Terms; Rig Month Plans; User Rig Mapping; Corrective Actions Reporting; HSE - Lagging Indicators; HSE - Leading Indicators; Rig Certificates; Training Log; Training Report; Hazard Cards; Incidents; Candidate Competencies Details; Candidate Interview Details; FS Employee; FS Employee Status; FS Previous Rig Experience; Offer Letter; Print Offer Letter</td>
+</tr>
+<tr>
+<td><code>mst_rig_operation</code></td>
+<td>Rig Operation</td>
+<td>Incident Dashboard; Incident Actions; Incident Details; Incident Register; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_rig_subtype</code></td>
+<td>Rig Subtype</td>
+<td>—</td>
+<td>Rigs</td>
+</tr>
+<tr>
+<td><code>mst_rig_type</code></td>
+<td>Rig Type</td>
+<td>Incident Dashboard; HSE Drill</td>
+<td>Rig Subtype; Rigs; Category To Rig Type Mapping</td>
+</tr>
+<tr>
+<td><code>mst_serv_subtype</code></td>
+<td>Service Subtype</td>
+<td>—</td>
+<td>FS Employee Status; FS Category To Service Subtype; FS Employee Status</td>
+</tr>
+<tr>
+<td><code>mst_serv_type</code></td>
+<td>Service Type</td>
+<td>—</td>
+<td>FS Employee Status; FS Category To Service Subtype; FS Employee Status</td>
+</tr>
+<tr>
+<td><code>mst_signable_doc</code></td>
+<td>Signable Documents</td>
+<td>Document To Sign Mapping</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_user</code></td>
+<td>Approver Mapping; User Management; Alert To Users; Rig Alert Recipients; Department To Interviewer Mapping; Document To Sign Mapping; User Category Mapping; User Rig Mapping; Offer Letter</td>
+<td>Banner Events; Birthday Mailer; Customise Sero; Email Log; Holiday Mailer; Mail Controls; Notice Board; Planned Downtime; User Rights</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_user_password</code></td>
+<td>User Management</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mst_vendor_type</code></td>
+<td>Vendor Type</td>
+<td>—</td>
+<td>Vendor</td>
+</tr>
+<tr>
+<td><code>mst_vessel_dept</code></td>
+<td>Vessel Department</td>
+<td>Hazard ID Card</td>
+<td>Certificates; Ranks</td>
+</tr>
+<tr>
+<td><code>mst_work_location</code></td>
+<td>Work Location</td>
+<td>Incident Dashboard; Incident Actions; Incident Details; Incident Register; Incident Root Cause</td>
+<td>Hazard ID Card</td>
+</tr>
+<tr>
+<td><code>mst_working_designation</code></td>
+<td>—</td>
+<td>User Management</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>mstx_vendor</code></td>
+<td>Vendor</td>
+<td>—</td>
+<td>Asset Report; IT Assets</td>
+</tr>
+<tr>
+<td><code>nationality_to_emp_type_mapping</code></td>
+<td>Nationality To Emp Type Mapping</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>notice_audience</code></td>
+<td>—</td>
+<td>Notice Board</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>notice_board</code></td>
+<td>Notice Board</td>
+<td>Planned Downtime</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>notification_trigger</code></td>
+<td>Notification Triggers</td>
+<td>Birthday Mailer; Holiday Mailer; Report Mails; Scheduled Mails; Incident Actions; Incident Details; Incident Root Cause</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>other_qhse_action</code></td>
+<td>Corrective Actions Reporting</td>
+<td>Compliance Radar; Incident Dashboard</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>project_contract</code></td>
+<td>Project Contract</td>
+<td>Monthly HSE Review; Rig Performance Masters; Client Manpower Approval</td>
+<td>Drilling Information; Drilling Work Shift; Project Drilling Rates; ILM Rate Terms</td>
+</tr>
+<tr>
+<td><code>project_contract_dtl</code></td>
+<td>Project Contract</td>
+<td>Contract Exposure; Fleet Operating Picture; Drilling Information; Hazard ID Card; Monthly HSE Review; Rig Performance Masters; Rig Performance Report; Client Manpower Approval; Make Employee</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>project_drilling_rate</code></td>
+<td>Project Drilling Rates</td>
+<td>Drilling Work Shift; Rig Performance Masters; Rig Performance Report</td>
+<td>Drilling Report</td>
+</tr>
+<tr>
+<td><code>rank_classification</code></td>
+<td>Rank Classification</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>reporting_structure</code></td>
+<td>Reporting Structure</td>
+<td>Ranks</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_cert</code></td>
+<td>Rig Certificates</td>
+<td>Compliance Radar; Rig Certificate Schedule</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_cert_schedule</code></td>
+<td>Rig Certificate Schedule</td>
+<td>Compliance Radar</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_crew_exception</code></td>
+<td>Rig Crew Exceptions</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_month_plan</code></td>
+<td>Rig Month Plans</td>
+<td>Rig Performance Masters; Rig Performance Report</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_planned_move</code></td>
+<td>—</td>
+<td>Rig Performance Masters</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_site_mapping</code></td>
+<td>Rig Site Mapping</td>
+<td>Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>rig_to_email_mapping</code></td>
+<td>Rig Alert Recipients</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sched_health_event</code></td>
+<td>—</td>
+<td>Mail Controls; Scheduled Mails</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sched_heartbeat</code></td>
+<td>—</td>
+<td>Mail Controls; Scheduled Mails</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sched_item</code></td>
+<td>—</td>
+<td>Mail Controls; Report Mails; Scheduled Mails</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sched_job</code></td>
+<td>—</td>
+<td>Mail Controls; Scheduled Mails</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sero_outfit</code></td>
+<td>—</td>
+<td>Banner Events; Customise Sero</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sero_setting</code></td>
+<td>—</td>
+<td>Customise Sero</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_audit_log</code></td>
+<td>Audit Trail; History and Revert</td>
+<td>Login Security</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_email_log</code></td>
+<td>Email Log</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_login_attempt</code></td>
+<td>Login Security</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_menu</code></td>
+<td>—</td>
+<td>Audit Trail; History and Revert; Notice Board</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_permission_preset</code></td>
+<td>User Rights</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_user_permissions</code></td>
+<td>User Rights</td>
+<td>Notice Board</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>sys_user_profile</code></td>
+<td>User Management; User Rights</td>
+<td>Banner Events; Birthday Mailer; Customise Sero; Holiday Mailer; Mail Controls; Notice Board; Planned Downtime</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>travel_eligibility</code></td>
+<td>Travel Eligibility</td>
+<td>—</td>
+<td>Offer Letter</td>
+</tr>
+<tr>
+<td><code>user_fs_catg_mapping</code></td>
+<td>User Category Mapping</td>
+<td>Employee Dashboard; Training Certificate to Rank Mapping; Training Group; Training Log; Applicants; Client Manpower Approval; Crew Group Mapping; Crew Roster; Crew Shift Schedule; Email Notification Letter; FS Certificates; FS Employee Qualifications; FS Previous Rig Experience; FS Relation Details; FS Visa Details; Key Personnel Schedule; Make Employee; Offer Letter; Print Offer Letter</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>user_rig_mapping</code></td>
+<td>User Rig Mapping</td>
+<td>Notice Board; Compliance Radar; Contract Exposure; Drilling Performance; Fleet Operating Picture; Fuel and Water; NPT Analysis; Rig Moves; Rig Operations; Rig Utilisation; Safety Performance; Drilling Information; Drilling Report; Client Manpower Approval; Crew Shift Schedule</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>wkgrp_indicator_type_mapping</code></td>
+<td>Workgroup To Indicator Type Mapping</td>
+<td>HSE - Lagging Indicators; HSE - Leading Indicators</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<div class="pn"><a class="prev" href="../reference/r5-glossary.html"><small>Previous</small>R5 Glossary</a><span></span></div></article>
+<footer>SerosIS · Product description · built from the application, its code and the legacy validation tracker · December 2026</footer></main>
+<aside id="rail" aria-label="On this page"></aside></div>
+</div>
+<div id="finder" hidden><div class="fbox"><input id="q" type="search" placeholder="Search every page, chapter and reference…" autocomplete="off" aria-label="Search"><div id="results"></div><div class="fhint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div></div></div>
+<div id="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<script>window.SITE_BASE="../";</script>
+<script src="../assets/site.js"></script>
+</body></html>

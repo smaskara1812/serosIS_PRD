@@ -94,12 +94,13 @@
 </ul>
 </details>
 </details>
-<details class="grp"><summary>Reference<em>5</em></summary><ul class="sub">
+<details class="grp"><summary>Reference<em>6</em></summary><ul class="sub">
 <li><a href="../reference/r1-rights-matrix-page-module-and-menu-key.html"><code>R1</code>Rights matrix – page, module and menu key</a></li>
 <li><a href="../reference/r2-api-surface.html"><code>R2</code>API surface</a></li>
 <li><a href="../reference/r3-legacy-validation-coverage-by-page.html"><code>R3</code>Legacy validation coverage by page</a></li>
 <li><a href="../reference/r4-known-gaps-and-planned-work.html"><code>R4</code>Known gaps and planned work</a></li>
 <li><a href="../reference/r5-glossary.html"><code>R5</code>Glossary</a></li>
+<li><a href="../reference/r6-which-page-touches-which-database-tables.html"><code>R6</code>Which page touches which database tables</a></li>
 </ul></details></nav>
 <div class="sidefoot"><span>SerosIS · Product description</span><button type="button" class="theme" id="theme" aria-label="Switch light or dark">◐</button></div></aside>
 <div class="stage">
@@ -127,6 +128,18 @@
 <tr>
 <td>Access</td>
 <td>App Admins only</td>
+</tr>
+<tr>
+<td>Saves to (main tables)</td>
+<td><code>sys_audit_log</code></td>
+</tr>
+<tr>
+<td>Other tables its code touches</td>
+<td><code>sys_menu</code></td>
+</tr>
+<tr>
+<td>Backend code</td>
+<td><code>core.views.admin_audit_history_api</code>, <code>core.views.admin_audit_revert_api</code>, <code>core.views.admin_history_settings_api</code></td>
 </tr>
 </tbody>
 </table>
